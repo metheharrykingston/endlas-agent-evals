@@ -1,6 +1,6 @@
 # EXP-10 · Self-organising neural architecture
 
-The development diagnostic compared memory designs for delayed recall. Short traces were the strongest candidate at 33.5% source recall and 27.0% target recall. The diagnostic failed its readiness criteria. A subsequent full attempt stopped because the required diagnostic receipt was missing, leaving no full evaluation result.
+We tried several memory designs on delayed recall. Short traces did best, with 33.5% on the source tasks and 27.0% on the target. That fell short of the diagnostic gates. The full attempt stopped before evaluation when it couldn’t find the required diagnostic receipt.
 
 | Run | Verdict | Evidence |
 | --- | --- | --- |

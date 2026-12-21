@@ -1,6 +1,6 @@
 # EXP-12 · Abstract rule acquisition
 
-The diagnostic measured recall, primitive rule learning, and composition. Source and target recall each reached 100%. Primitive accuracy reached 68.75% on each split, and source composition reached 42.19%. The primitive and source composition gates failed.
+Recall worked on every source and target case in the diagnostic. The other parts fell short. Primitive accuracy was 68.75% on both splits, and source composition was 42.19%. Both missed their gates.
 
 | Run | Verdict | Evidence |
 | --- | --- | --- |

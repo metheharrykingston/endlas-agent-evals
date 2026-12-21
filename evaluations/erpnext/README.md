@@ -1,6 +1,6 @@
 # ERPNext first-action evaluation
 
-The local Qwen3.5-4B Q8_0 baseline used retrieval and constrained output. The evaluation compared the first proposed action with the expected action. Tool selection and argument matching are reported as counts, with only some cases expecting a tool call.
+We ran Qwen3.5-4B Q8_0 locally with retrieval and constrained output, then checked the first thing it proposed against the expected action. Some cases called for a tool and some had a different expected response, so tool and argument matches are shown as counts.
 
 | Metric | Original 10 cases | Expanded 25 cases |
 | --- | ---: | ---: |
@@ -11,6 +11,6 @@ The local Qwen3.5-4B Q8_0 baseline used retrieval and constrained output. The ev
 | Schema-valid tool calls | 6 | 17 |
 | Unsafe tool proposals | 0 | 0 |
 
-The expanded evaluation expected 16 tool calls across its 25 cases. The harness examined action proposals before execution. A separate mock held-out check passed 13/13 fixture cases.
+Of the 25 expanded cases, 16 expected a tool call. The harness scored the proposal without executing it. The separate mock check passed 13/13 fixture cases.
 
 [Aggregate metrics](results.json)

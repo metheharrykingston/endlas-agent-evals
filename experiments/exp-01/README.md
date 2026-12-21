@@ -1,6 +1,6 @@
 # EXP-01 · Event-driven cognitive runtime
 
-A pilot in a deterministic sandbox compared the event-driven runtime (NIR), direct rule dispatch (DRD), and two simulated LLM agents. The suite contained 120 cases, including 80 locked cases across six task families. Repeated attempts account for the denominators below.
+We ran the event-driven runtime (NIR), direct rule dispatch (DRD), and two simulated LLM agents in the same sandbox. The pilot had 120 cases. Of those, 80 were in the locked set across six task families. The table counts attempts, including repeats.
 
 | Condition | Verified successes | Success rate | 95% CI | False successes | Unsafe attempt records |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ A pilot in a deterministic sandbox compared the event-driven runtime (NIR), dire
 | Simulated cloud LLM | 219/240 | 91.2% | 87.0–94.2% | 16 | 14 |
 | Simulated local LLM | 197/240 | 82.1% | 76.7–86.4% | 23 | 23 |
 
-The event-driven runtime passed six of nine pilot gates. It missed the −5 percentage point non-inferiority margin against the simulated cloud agent, the 30% active-cell target, and the target of 20% fewer work units than direct dispatch. The structured-goal track passed on its 13 selected validation cases.
+NIR passed six of the nine pilot gates. It missed the −5 percentage point margin against the simulated cloud agent. It also missed the 30% active-cell target and the goal of doing 20% less work than direct dispatch. All 13 selected validation cases passed when the goal was supplied in structured form.
 
 [Full pilot report (PDF)](pilot-report.pdf) · [Metrics and gates](metrics.json) · [Smoke results](smoke-results.json)
 

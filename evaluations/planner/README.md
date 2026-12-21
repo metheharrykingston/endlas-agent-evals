@@ -1,10 +1,10 @@
 # Planner model diagnostic
 
-The local Qwen3.5-4B base model and a fine-tuned variant each generated responses for the same six synthetic planning cases. All 12 generations reached the 160-token cap. The available qualitative review covers the visible base-model responses.
+We gave the local Qwen3.5-4B base model and the fine-tuned variant the same six planning prompts. Both hit the 160-token cap on every case. The observations below come from the visible part of the base model’s answers.
 
 | Configuration | Cases at token cap | Total generation time |
 | --- | ---: | ---: |
 | Base model | 6/6 | 50.5 min |
 | Fine-tuned variant | 6/6 | 31.7 min |
 
-The visible base responses included invented dates and a schedule that placed a prerequisite review after finalization. Other cases ended before the expected clarification or approval behavior could be assessed. No automated quality score was recorded, and time differences are descriptive across the recorded runs.
+The base model invented dates in one answer and scheduled a prerequisite review after finalization in another. A few answers ended too early to tell whether the model would have asked for clarification or approval. We recorded run times and qualitative observations.

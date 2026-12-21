@@ -1,10 +1,10 @@
 # Endlas Agent Evaluations
 
-Public archive of Endlas experiment reports, evaluation results, and test outcomes. Reports record the evaluation protocol, baselines, and limitations where available. Published artifacts include aggregate metrics, selected result tables, and figures.
+This is where we keep the public results from Endlas experiments and agent tests. Start with the run you’re interested in. Each report gives the setup and results, with charts or data tables where we have them.
 
-## Research experiments
+## Experiments
 
-| Experiment | Evidence | Main result |
+| Experiment | Run | What happened |
 | --- | --- | --- |
 | [EXP-01 · Event-driven cognitive runtime](experiments/exp-01/README.md) | Locked pilot | 223/260 verified successes (85.8%) for the event-driven runtime. Six of nine gates passed. Both LLM baselines were simulated. |
 | [EXP-01B · Learning meaning from action](experiments/exp-01b/README.md) | Locked pilot | Active probing solved 90/90 cases with 33.3% fewer median probes than random. A matched direct updater also solved 90/90. |
@@ -18,11 +18,11 @@ Public archive of Endlas experiment reports, evaluation results, and test outcom
 
 ## Agent evaluations and tests
 
-| Evaluation | Main result |
+| Evaluation | What happened |
 | --- | --- |
 | [Master workflow crash recovery](evaluations/master-workflow/README.md) | Resumed from a persisted checkpoint and completed 21/21 modules and 308/308 tasks in the local sandbox. |
 | [ERPNext first-action evaluation](evaluations/erpnext/README.md) | 18/25 exact first-action matches for the local baseline. The evaluation scored proposals before tool execution. |
 | [Planner model diagnostic](evaluations/planner/README.md) | Six synthetic cases per model configuration. All generations reached the 160-token cap. |
 | [Test results](test-results.md) | Smoke tests, evaluator self-checks, and native and Python correctness suites. |
 
-A smoke run checks that a small profile executes. A diagnostic run checks development gates or readiness for a full run. A full verdict applies the experiment's acceptance gates to its full protocol. These profiles use different case counts and serve different purposes.
+Smoke runs are quick checks that the setup works. Diagnostic runs use a development set to see if a full run is worth starting. The full result uses the experiment’s acceptance criteria and full set of cases.

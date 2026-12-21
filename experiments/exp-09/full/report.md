@@ -1,4 +1,4 @@
-# EndLas EXP-09 - Multi-Task Neural Intelligence Report
+# EXP-09 · five-seed run
 
 - Protocol: **full**
 - Verdict: **FAIL** (exit code 3)
@@ -6,6 +6,8 @@
 - Config hash: `56bf71f95fb543538a972ec312e492ff5b8c127db7730af75af917cafd6ef635`
 - Hardware: Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz, 15673.6 MB RAM
 - Total wall time: 18001.88 s
+
+The shared model missed the main navigation, pattern, and recall gates. Transfer to variants was the exception.
 
 ## Acceptance gates
 
@@ -87,15 +89,10 @@
 - Peak RSS: 50.05859375 MB
 - Throughput speedups (event vs full-tick): {'activity_0.01': 1.07, 'activity_0.05': 1.13, 'activity_0.2': 1.76}
 
-The sparse-throughput diagnostic carries EXP-08's unresolved
-limitation forward (event delivery dominates both kernels at
-the spec operating point); it is reported, not gated.
+Event delivery dominated both kernels at the operating point used in EXP-08. The throughput numbers here are diagnostic.
 
 ## Scope
 
-This report measures learning, transfer and adaptation on the
-defined task families. It does not claim general intelligence,
-human-like cognition or universal transfer; negative results are
-reported as-is.
+The scores apply to the navigation, pattern classification, and delayed recall tasks used in EXP-09.
 
-See the [machine-readable summary](summary.json) and [transfer curves](transfer_curves.csv).
+[Run data](summary.json) · [Transfer curves](transfer_curves.csv)

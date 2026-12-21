@@ -1,4 +1,4 @@
-# EndLas EXP-09 - Multi-Task Neural Intelligence Report
+# EXP-09 · one-seed smoke run
 
 - Protocol: **smoke**
 - Verdict: **SMOKE_ONLY** (exit code 0)
@@ -6,6 +6,8 @@
 - Config hash: `74c65e551659e57e3f01c163c028f5b5d8e8516adc703f838cc4482792f5eeb9`
 - Hardware: Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz, 15673.6 MB RAM
 - Total wall time: 702.45 s
+
+This run exercised the pipeline with one seed and the pattern-transfer variant. Some checks were outside the smoke profile.
 
 ## Acceptance gates
 
@@ -51,15 +53,10 @@
 - Peak RSS: 46.97265625 MB
 - Throughput speedups (event vs full-tick): {'activity_0.01': 1.53, 'activity_0.05': 1.09, 'activity_0.2': 1.18}
 
-The sparse-throughput diagnostic carries EXP-08's unresolved
-limitation forward (event delivery dominates both kernels at
-the spec operating point); it is reported, not gated.
+The throughput measurements show how the two kernels behaved on this small run. They are diagnostic.
 
 ## Scope
 
-This report measures learning, transfer and adaptation on the
-defined task families. It does not claim general intelligence,
-human-like cognition or universal transfer; negative results are
-reported as-is.
+The scores apply to the navigation, pattern classification, and delayed recall tasks used in EXP-09.
 
-See the [machine-readable summary](summary.json) and [transfer curves](transfer_curves.csv).
+[Run data](summary.json) · [Transfer curves](transfer_curves.csv)

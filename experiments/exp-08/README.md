@@ -1,8 +1,8 @@
 # EXP-08 · Autonomous neural decision-making
 
-A spiking neural engine learned a policy in a simulated grid world. Frozen evaluation over five seeds measured 81.9% success across 1,000 held-out episodes (95% CI 79.4–84.2%), compared with 46.0% for uniform random, 53.8% for matched-budget tabular Q-learning, and a 100% shortest-path oracle. The masked-cue associative-memory probe scored 90/100.
+We trained a spiking neural engine to navigate a simulated grid, then froze the weights and ran 1,000 held-out episodes across five seeds. It solved 81.9% (95% CI 79.4–84.2%). Random actions got 46.0%, tabular Q-learning with the same budget got 53.8%, and the shortest-path oracle got 100%. On the masked-cue memory test, the engine got 90/100.
 
-Both archived hardware profiles reported **PARTIAL**. Held-out success and latency gates passed. The 2× sparse-throughput target failed on both profiles, with measured p95 decision latency of 1.11 ms on the reference host and 0.69 ms on the workstation.
+Both CPU runs came back **PARTIAL**. The held-out success and latency gates passed, but neither machine reached the 2× sparse-throughput goal. Decision latency at p95 was 1.11 ms on the reference host and 0.69 ms on the workstation.
 
 | Profile | Report | Results |
 | --- | --- | --- |

@@ -1,7 +1,6 @@
-# Experiment 18 Results
-## Uncertainty decomposition
+# EXP-18 · Uncertainty decomposition
 
-Runs: 16 independent seeds, 180 self-generated experiments per strategy.
+We compared five exploration strategies over 16 independent seeds, with 180 self-generated experiments per strategy.
 
 | Strategy | Final mean MSE ↓ | Error AUC ↓ | Variance correlation ↑ | Grid coverage ↑ |
 |---|---:|---:|---:|---:|
@@ -12,7 +11,7 @@ Runs: 16 independent seeds, 180 self-generated experiments per strategy.
 | Oracle-noise control | 0.1687 | 0.1952 | -0.518 | 1.000 |
 
 ### Paired bootstrap comparisons
-Differences are decomposed minus comparison. Negative mean-MSE difference is better.
+Each difference subtracts the comparison score from the decomposed strategy’s score. For mean prediction error, a negative difference favors the decomposed strategy.
 
 - vs random mean MSE: **-0.0022**, 95% CI [-0.0046, 0.0003]
 - vs disagreement-only mean MSE: **-0.0018**, 95% CI [-0.0044, 0.0008]
@@ -20,13 +19,13 @@ Differences are decomposed minus comparison. Negative mean-MSE difference is bet
 - vs random variance MSE: **0.0003**, 95% CI [-0.0005, 0.0010]
 - vs oracle mean MSE: **-0.0061**, 95% CI [-0.0096, -0.0025]
 
-No arbitrary pass/fail threshold was used.
+The run compared strategies without a pass/fail cutoff.
 
 ## Method
 
-The simulation compares five ways to choose continuous two-dimensional actions. The proposed strategy uses predictor disagreement, learned environmental variance, and coverage of action space as separate signals. The oracle control receives true noise values and learns the mean from observations.
+The strategies choose continuous two-dimensional actions. The decomposed version tracks three things separately: how much its predictors disagree, how noisy the environment seems, and how much of the action space it has sampled. The oracle control gets the true noise values and still has to learn the mean from observations.
 
-The proposed strategy had the lowest mean MSE in these runs. The paired 95% intervals against random, disagreement-only, and noise avoidance each include zero.
+The decomposed strategy finished with the lowest mean MSE. The gap was small. The paired 95% intervals against random, disagreement-only, and noise avoidance all include zero.
 
 [Per-seed results](all_runs.csv) · [Aggregate metrics](metrics.json)
 

@@ -1,6 +1,6 @@
 # EXP-12B · Neural learning stabilisation
 
-The follow-up tested changes to learning and routing using nested ablations. The primary diagnostic arm reached 91.67% primitive accuracy on both source and target and 87.5% source composition accuracy. The recorded full retry stopped while producing the gate report, so the full verdict is **incomplete**.
+We tested changes to learning and routing in sequence, with each ablation building on the previous one. The main diagnostic arm reached 91.67% primitive accuracy on both splits and 87.5% source composition accuracy. The full retry stopped at the reporting step. Its verdict is **incomplete**.
 
 | Run | Verdict | Evidence |
 | --- | --- | --- |

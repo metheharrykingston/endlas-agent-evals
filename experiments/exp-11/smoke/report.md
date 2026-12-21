@@ -1,10 +1,12 @@
-# EndLas EXP-11 results
+# EXP-11 · Smoke test
 
-Verdict **SMOKE_ONLY**
+This run checked that the evaluation pipeline could finish on the small profile.
 
-Profile smoke, runtime 28.4 seconds
+**Run status** · SMOKE_ONLY
+
+Run time 28.4 seconds
 
 Effective configuration 8d1da166df606660cfec0f885d6c32bfded8baf497db82f98c190bf19089cce8
 Split 516f2e358ca76995bff6e8b2203ed80c2dc360623372ebe97a32adf0b41ea9c3
 
-The [machine-readable summary](summary.json) records the metrics available for this profile. Supervised probe weights are isolated from reward-trained checkpoints.
+The supervised probes used separate weights from the reward-trained checkpoints. [Run data](summary.json)

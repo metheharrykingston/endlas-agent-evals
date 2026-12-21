@@ -1,8 +1,10 @@
-# EndLas EXP-12B results
+# EXP-12B · Learning and routing diagnostic
 
-Verdict **DIAGNOSTIC_READY**
+T1 cleared the readiness gates. The tables below give the thresholds and show how the conditional T2 arm did.
 
-Profile diagnose, 990.1 seconds
+**Run status** · DIAGNOSTIC_READY
+
+Run time 990.1 seconds
 
 Effective configuration 81d52de1bef3d7337057b03c714796220ec35172234f4394227dfcfe0c6809c5
 Split 243d227add91a4013df5be7d39edb61f17770c207011f2f97db7ddb7be44daf9
@@ -22,14 +24,13 @@ Local diagnostic timings estimate 0.6 hours for full. Probe, scheduling, and I/O
 | c2_source | PASS | 0.875 | 0.75 |
 | c2_min_seed | PASS | 0.8125 | 0.6 |
 
-The object state, temporal separation, and recurrent application order are designed.
-Transition parameters and routing are learned from terminal rewards.
-Missing-pair scores test an explicit permutation prior. The non-bijective world tests its limit.
-See the [machine-readable summary](summary.json) for the metrics available for this profile.
+The experiment supplies the object state, timing, and order of operations. The learner uses terminal rewards to learn the transition parameters and routing. The missing-pair cases test the permutation prior, and the non-bijective world puts that prior under strain.
 
-## EXP-12B interpretation
+[Run data](summary.json)
 
-The A0–A7 contrasts are nested. Each adjacent change is conditional on earlier settings.
+## Reading the ablations
+
+A0 through A7 build on each other. Each comparison depends on the settings already in place.
 
 Compare sampled success against expected correct-action probability on the same cases. Inspect state, routing, and oracle controls separately. Oracle and supervised probes are diagnostic and never determine readiness or final gates.
 

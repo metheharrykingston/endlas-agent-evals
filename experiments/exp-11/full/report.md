@@ -1,8 +1,10 @@
-# EndLas EXP-11 results
+# EXP-11 · Full compositional reasoning run
 
-Verdict **FAIL**
+The primitive tests cleared their gates. The A2 composition tests and the complementary unseen-pair tests fell short.
 
-Profile full, runtime 5217.1 seconds
+**Run status** · FAIL
+
+Run time 5217.1 seconds
 
 Effective configuration 0642028ad6e084338df4ce62d7fc2e115274159370fd524e5e35132a111192de
 Split 20b163f4728d6338517a5e593e80b061c7fc1b9a18c614c6682ee27d20c027ae
@@ -31,4 +33,4 @@ Split 20b163f4728d6338517a5e593e80b061c7fc1b9a18c614c6682ee27d20c027ae
 | b_unseen_target | FAIL | 0.0 | 0.6 |
 | cpu | PASS | p95 1.170 ms, peak RSS 231.4 MiB | {'p95_ms': 50.0, 'rss_fraction': 0.6} |
 
-The [machine-readable summary](summary.json) records the metrics available for this profile. Supervised probe weights are isolated from reward-trained checkpoints.
+The supervised probes used separate weights from the reward-trained checkpoints. [Run data](summary.json)

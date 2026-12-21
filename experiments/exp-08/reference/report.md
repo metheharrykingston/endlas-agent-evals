@@ -1,9 +1,11 @@
-# EXP-08 experiment report
+# EXP-08 on the reference CPU
 
 - Machine: Intel(R) Xeon(R) Processor, 2 cores, 4159.6 MB RAM, Python 3.12.16
 - Verdict: **PARTIAL**
 
-## Held-out decision performance (frozen weights)
+The engine reached the navigation and memory targets on this host. The result stayed partial because sparse throughput fell short of 2×.
+
+## Held-out navigation with frozen weights
 
 | model | success | timeout | median steps/oracle |
 |---|---|---|---|
@@ -21,7 +23,7 @@
 
 Aggregate success 0.819 (95% CI 0.794-0.842 over 1000 episodes); min seed 0.780; median path ratio 1.00
 
-### stress suite
+### Stress suite
 
 | model | success | timeout |
 |---|---|---|
@@ -31,7 +33,7 @@ Aggregate success 0.819 (95% CI 0.794-0.842 over 1000 episodes); min seed 0.780;
 | seed_3 | 0.680 | 0.320 |
 | seed_4 | 0.580 | 0.420 |
 
-### partial suite
+### Partial-observation suite
 
 | model | success | timeout |
 |---|---|---|
@@ -112,8 +114,8 @@ Event-vs-full speedup at 1% activity: n=1000: 1.31x, n=10000: 1.34x, n=100000: 1
 
 ## Charts
 
-![training_curves.png](charts/training_curves.png)
-![eval_comparison.png](charts/eval_comparison.png)
-![ablations.png](charts/ablations.png)
-![assoc_confusion.png](charts/assoc_confusion.png)
-![benchmark.png](charts/benchmark.png)
+![Training success over time](charts/training_curves.png)
+![Held-out success by model](charts/eval_comparison.png)
+![Ablation results](charts/ablations.png)
+![Masked-cue recall confusion matrix](charts/assoc_confusion.png)
+![Event-driven and full-tick benchmark](charts/benchmark.png)

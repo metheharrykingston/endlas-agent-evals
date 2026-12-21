@@ -1,8 +1,10 @@
-# EndLas EXP-10 results
+# EXP-10 · Delayed-recall diagnostic
 
-Verdict **DIAGNOSTIC_FAIL**
+Short traces did best on both splits. The target score was still only 27.0%.
 
-Profile diagnose, runtime 98.9 seconds
+**Run status** · DIAGNOSTIC_FAIL
+
+Run time 98.9 seconds
 
 Raw configuration SHA-256 `2d20ae39e72b948afca26b503256f5bc82cedc37e8f52137fff763c6e7f8b831`
 
@@ -17,4 +19,4 @@ Effective configuration SHA-256 `5f38877f7c95ec8cddb2641f3f67210f4d7f37891b85dc5
 | short_traces | 33.5% | 27.0% |
 | reward_gated | 29.2% | 25.0% |
 
-See the [machine-readable summary](summary.json) for branch comparisons and recorded metrics.
+[Run data](summary.json)

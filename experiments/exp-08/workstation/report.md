@@ -1,9 +1,11 @@
-# EXP-08 experiment report
+# EXP-08 on the workstation
 
 - Machine: Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz, 8 cores, 15673.6 MB RAM, Python 3.12.3
 - Verdict: **PARTIAL**
 
-## Held-out decision performance (frozen weights)
+This run includes the benchmark up to 1 million neurons. Latency passed, but the event-driven kernel still missed the sparse-throughput target.
+
+## Held-out navigation with frozen weights
 
 | model | success | timeout | median steps/oracle |
 |---|---|---|---|
@@ -21,7 +23,7 @@
 
 Aggregate success 0.819 (95% CI 0.794-0.842 over 1000 episodes); min seed 0.780; median path ratio 1.00
 
-### stress suite
+### Stress suite
 
 | model | success | timeout |
 |---|---|---|
@@ -31,7 +33,7 @@ Aggregate success 0.819 (95% CI 0.794-0.842 over 1000 episodes); min seed 0.780;
 | seed_3 | 0.680 | 0.320 |
 | seed_4 | 0.580 | 0.420 |
 
-### partial suite
+### Partial-observation suite
 
 | model | success | timeout |
 |---|---|---|
@@ -148,8 +150,8 @@ Event-vs-full speedup at 1% activity: n=1000: 1.04x, n=10000: 0.94x, n=100000: 1
 
 ## Charts
 
-![training_curves.png](charts/training_curves.png)
-![eval_comparison.png](charts/eval_comparison.png)
-![ablations.png](charts/ablations.png)
-![assoc_confusion.png](charts/assoc_confusion.png)
-![benchmark.png](charts/benchmark.png)
+![Training success over time](charts/training_curves.png)
+![Held-out success by model](charts/eval_comparison.png)
+![Ablation results](charts/ablations.png)
+![Masked-cue recall confusion matrix](charts/assoc_confusion.png)
+![Event-driven and full-tick benchmark](charts/benchmark.png)

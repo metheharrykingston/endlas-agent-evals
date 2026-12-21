@@ -1,11 +1,11 @@
 # Endlas test results
 
-These checks cover specific harness behavior, deterministic replay, and software correctness. Experiment verdicts and performance gates are linked separately for each run.
+These are the checks we ran on the software and the evaluation harness. Follow the run links for the actual experiment scores.
 
 | Suite | Source run | Result |
 | --- | --- | --- |
 | [EXP-01 smoke](experiments/exp-01/smoke-results.json) | Archived | Event-driven runtime 10/10, direct dispatch 8/10, simulated LLM 10/10. |
-| [EXP-01B evaluator self-checks](experiments/exp-01b/README.md) | Archived | Scorer detected a wrong expected value and unrelated state changes. A hard-coded mapping failed in 9/10 shuffled development worlds, and fixed-seed replay matched. |
+| [EXP-01B evaluator self-checks](experiments/exp-01b/README.md) | Archived | The scorer caught a wrong expected value and a change to an unrelated object. A hard-coded mapping failed in 9/10 shuffled development worlds, and fixed-seed replay matched. |
 | [EXP-08 correctness](experiments/exp-08/README.md) | Rechecked 21 December 2026 | Native CTest 1/1 and Python pytest 27/27. |
 | [EXP-09 correctness](experiments/exp-09/full/report.md) | Archived full and smoke | Python pytest 58/58 in each run. Deterministic replay and checkpoint restoration passed. |
 | [EXP-10 correctness](experiments/exp-10/README.md) | Archived smoke, diagnostic, and full attempt | Native CTest 1/1 and Python pytest 60/60 in each run. |
@@ -15,4 +15,4 @@ These checks cover specific harness behavior, deterministic replay, and software
 | [Master workflow crash recovery](evaluations/master-workflow/README.md) | Rechecked 21 December 2026 | 21/21 modules and 308/308 tasks completed after checkpoint restart in the local sandbox. |
 | [ERPNext mock holdout](evaluations/erpnext/results.json) | Archived | 13/13 fixture cases passed. |
 
-The EXP-09 through EXP-12B software suites come from successive versions of the same experiment package, so their test counts overlap.
+EXP-09 through EXP-12B share a test suite that grew over time. Some of the same tests appear in several rows.
