@@ -6,7 +6,10 @@ This is where we keep the public results from Endlas experiments and agent tests
 
 ## Desktop preview
 
-[Download EndLas Browser for Ubuntu 24.04 (x86-64)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-preview.1). The release includes the `.deb`, installation steps, and a checksum. Windows and macOS packages are pending native install testing.
+- [Windows x64 setup (.exe)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-windows-preview.1) — unsigned preview. Setup verified in Wine. Native Windows launch is pending.
+- [Ubuntu 24.04 x86-64 installer (.deb)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-preview.1) — install and browser launch verified on Ubuntu 24.04.
+
+Both downloads include installation steps and a checksum.
 
 ## Experiments
 
