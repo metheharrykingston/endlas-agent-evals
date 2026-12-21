@@ -4,6 +4,10 @@ This is where we keep the public results from Endlas experiments and agent tests
 
 [Eval cards](eval-cards/README.md) · [Versioned scorecard](scorecard.md) · [Failure analysis](failure-analysis.md) · [Public synthetic examples](synthetic-examples.md)
 
+## Desktop preview
+
+[Download EndLas Browser for Ubuntu 24.04 (x86-64)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-preview.1). The release includes the `.deb`, installation steps, and a checksum. Windows and macOS packages are pending native install testing.
+
 ## Experiments
 
 | Experiment | Run | What happened |
