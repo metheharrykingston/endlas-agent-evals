@@ -4,6 +4,29 @@ This is where we keep the public results from Endlas experiments and agent tests
 
 [Eval cards](eval-cards/README.md) · [Versioned scorecard](scorecard.md) · [Failure analysis](failure-analysis.md) · [Public synthetic examples](synthetic-examples.md)
 
+## Research scope
+
+EndLas investigates how autonomous software systems can perceive tasks, make decisions, adapt to feedback, and execute work reliably. The research combines agent evaluation with experimental cognitive architectures, including neuromorphic-inspired computation and learning mechanisms that are studied independently of conventional language-model pipelines.
+
+This repository is a **public evidence and benchmarking archive**, not the full EndLas implementation. Its purpose is to make research progress inspectable through explicit test conditions, measured outcomes, limitations, and failure reports.
+
+### Research directions
+
+- **Event-driven cognitive computation:** programmable activation, inhibition, state transitions, and sparse processing rather than assuming every decision needs a full model inference.
+- **Learning through interaction:** testing whether a system can discover task-relevant rules from actions, observations, and feedback.
+- **Memory and generalisation:** measuring delayed recall, compositional reasoning, abstract rule acquisition, and transfer to unfamiliar cases.
+- **Self-organising architectures:** evaluating whether computational structure can adapt while remaining measurable and testable.
+- **Autonomous agents:** assessing planning, first-action selection, workflow execution, checkpoint recovery, and failure handling.
+- **Uncertainty and reliability:** separating prediction uncertainty from observed noise and documenting where apparent improvements do not survive comparison.
+
+### How to read the results
+
+Each result should be interpreted in the context of its own benchmark, data split, baseline, and acceptance criteria. A **pass** indicates only that the specified gates were met; it is not a claim of general intelligence or production readiness. A **fail** or **partial** result remains valuable evidence about current limitations. Simulated comparisons are identified as such, and diagnostic results are not presented as completed full evaluations.
+
+Public reports may include aggregate metrics, experimental configurations, acceptance thresholds, synthetic examples, scorecards, and failure analysis. Internal source code, sensitive workflow details, private datasets, and proprietary implementations are not required for a result to be documented here.
+
+The goal is rigorous, reproducible reporting wherever enough public detail is available, not a collection of inflated performance claims.
+
 ## Desktop preview
 
 - [Windows x64 setup (.exe)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-windows-preview.1) — unsigned preview. Setup verified in Wine. Native Windows launch is pending.
