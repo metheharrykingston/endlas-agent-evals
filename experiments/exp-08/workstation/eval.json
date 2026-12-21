@@ -1,0 +1,163 @@
+{
+  "test_maps": 200,
+  "models": {
+    "seed_0": {
+      "episodes": 200,
+      "success": 0.81,
+      "timeout_rate": 0.19,
+      "median_ratio": 1.0,
+      "mean_steps": 26.695
+    },
+    "seed_1": {
+      "episodes": 200,
+      "success": 0.78,
+      "timeout_rate": 0.22,
+      "median_ratio": 1.0,
+      "mean_steps": 29.14
+    },
+    "seed_2": {
+      "episodes": 200,
+      "success": 0.85,
+      "timeout_rate": 0.15,
+      "median_ratio": 1.25,
+      "mean_steps": 23.44
+    },
+    "seed_3": {
+      "episodes": 200,
+      "success": 0.835,
+      "timeout_rate": 0.165,
+      "median_ratio": 1.0,
+      "mean_steps": 24.465
+    },
+    "seed_4": {
+      "episodes": 200,
+      "success": 0.82,
+      "timeout_rate": 0.18,
+      "median_ratio": 1.0,
+      "mean_steps": 25.86
+    },
+    "no_recurrence_seed_0": {
+      "episodes": 200,
+      "success": 0.73,
+      "timeout_rate": 0.27,
+      "median_ratio": 1.0,
+      "mean_steps": 32.51
+    },
+    "no_recurrence_seed_1": {
+      "episodes": 200,
+      "success": 0.78,
+      "timeout_rate": 0.22,
+      "median_ratio": 1.0,
+      "mean_steps": 27.675
+    },
+    "no_stdp_seed_0": {
+      "episodes": 200,
+      "success": 0.805,
+      "timeout_rate": 0.195,
+      "median_ratio": 1.0,
+      "mean_steps": 26.96
+    },
+    "no_stdp_seed_1": {
+      "episodes": 200,
+      "success": 0.8,
+      "timeout_rate": 0.2,
+      "median_ratio": 1.0,
+      "mean_steps": 27.165
+    },
+    "no_learning_seed_0": {
+      "episodes": 200,
+      "success": 0.035,
+      "timeout_rate": 0.965,
+      "median_ratio": 1.0,
+      "mean_steps": 96.575
+    },
+    "no_learning_seed_1": {
+      "episodes": 200,
+      "success": 0.035,
+      "timeout_rate": 0.965,
+      "median_ratio": 1.0,
+      "mean_steps": 96.575
+    }
+  },
+  "stress": {
+    "seed_0": {
+      "episodes": 50,
+      "success": 0.64,
+      "timeout_rate": 0.36,
+      "median_ratio": 1.2361111111111112,
+      "mean_steps": 42.06
+    },
+    "seed_1": {
+      "episodes": 50,
+      "success": 0.6,
+      "timeout_rate": 0.4,
+      "median_ratio": 1.0,
+      "mean_steps": 44.56
+    },
+    "seed_2": {
+      "episodes": 50,
+      "success": 0.64,
+      "timeout_rate": 0.36,
+      "median_ratio": 1.1,
+      "mean_steps": 42.92
+    },
+    "seed_3": {
+      "episodes": 50,
+      "success": 0.68,
+      "timeout_rate": 0.32,
+      "median_ratio": 1.0,
+      "mean_steps": 36.7
+    },
+    "seed_4": {
+      "episodes": 50,
+      "success": 0.58,
+      "timeout_rate": 0.42,
+      "median_ratio": 1.0,
+      "mean_steps": 49.12
+    }
+  },
+  "partial": {
+    "seed_0": {
+      "episodes": 50,
+      "success": 0.8,
+      "timeout_rate": 0.2,
+      "median_ratio": 1.0,
+      "mean_steps": 26.92
+    },
+    "seed_1": {
+      "episodes": 50,
+      "success": 0.78,
+      "timeout_rate": 0.22,
+      "median_ratio": 1.2857142857142858,
+      "mean_steps": 31.58
+    },
+    "seed_2": {
+      "episodes": 50,
+      "success": 0.84,
+      "timeout_rate": 0.16,
+      "median_ratio": 1.3246753246753247,
+      "mean_steps": 26.28
+    },
+    "seed_3": {
+      "episodes": 50,
+      "success": 0.78,
+      "timeout_rate": 0.22,
+      "median_ratio": 1.0,
+      "mean_steps": 27.22
+    },
+    "seed_4": {
+      "episodes": 50,
+      "success": 0.74,
+      "timeout_rate": 0.26,
+      "median_ratio": 1.0,
+      "mean_steps": 32.22
+    }
+  },
+  "gates": {
+    "aggregate_success": 0.819,
+    "min_seed_success": 0.78,
+    "median_ratio_of_successful": 1.0,
+    "aggregate_success_ge_80": true,
+    "each_seed_ge_70": true
+  }
+}

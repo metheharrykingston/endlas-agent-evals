@@ -1,0 +1,335 @@
+{
+  "experiment": "exp09",
+  "protocol": "smoke",
+  "verdict": "SMOKE_ONLY",
+  "exit_code": 0,
+  "gates": [
+    {
+      "gate": "correctness_tests",
+      "value": true,
+      "status": "PASS",
+      "detail": "unit + integration tests"
+    },
+    {
+      "gate": "deterministic_replay",
+      "value": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "gate": "checkpoint_restoration",
+      "value": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "gate": "decision_latency_p95_ms",
+      "value": 0.477,
+      "status": "PASS",
+      "detail": "threshold 50.0 ms"
+    },
+    {
+      "gate": "no_oom",
+      "value": true,
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "gate": "nav_aggregate",
+      "value": {
+        "mean": 0.7,
+        "min_seed": 0.7,
+        "seeds": [
+          0.7
+        ]
+      },
+      "status": "FAIL",
+      "detail": ""
+    },
+    {
+      "gate": "pattern_aggregate",
+      "value": {
+        "mean": 1.0,
+        "min_seed": 1.0
+      },
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "gate": "recall_aggregate",
+      "value": {
+        "mean": 0.6,
+        "min_seed": 0.6
+      },
+      "status": "FAIL",
+      "detail": ""
+    },
+    {
+      "gate": "nav_margin_over_random",
+      "value": {
+        "margin_pp": 40.0,
+        "random": 0.3
+      },
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "gate": "nav_path_ratio",
+      "value": 2.2,
+      "status": "FAIL",
+      "detail": ""
+    },
+    {
+      "gate": "retention_vs_specialist",
+      "value": null,
+      "status": "UNMEASURED",
+      "detail": ""
+    },
+    {
+      "gate": "variant_transfer",
+      "value": {
+        "gains": {
+          "pattern": 0.6
+        },
+        "positive_variants": 1
+      },
+      "status": "FAIL",
+      "detail": ""
+    },
+    {
+      "gate": "cross_task_transfer",
+      "value": null,
+      "status": "UNMEASURED",
+      "detail": ""
+    },
+    {
+      "gate": "adaptation",
+      "value": {
+        "pattern": {
+          "final": 1.0,
+          "zero_shot": 0.9,
+          "improvement_pp": 10.0,
+          "status": "PASS"
+        }
+      },
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "gate": "retention_after_adaptation",
+      "value": {
+        "worst_drop_pp": 15.0,
+        "per_seed_drops_pp": {
+          "pattern": [
+            0.0,
+            0.0,
+            15.0
+          ]
+        }
+      },
+      "status": "FAIL",
+      "detail": ""
+    }
+  ],
+  "seeds": [
+    0
+  ],
+  "config_hash": "74c65e551659e57e3f01c163c028f5b5d8e8516adc703f838cc4482792f5eeb9",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+    "logical_cores": 8,
+    "ram_total_mb": 15673.6,
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+  },
+  "timings_s": {
+    "self_test": 0.05,
+    "multitask_train_eval": 700.48,
+    "controls": 0.01,
+    "specialists_controls": 0.0,
+    "variant_transfer": 0.39,
+    "cross_task_transfer": 0.0,
+    "adaptation_retention": 0.77,
+    "diagnostics": 0.74
+  },
+  "total_wall_s": 702.45,
+  "results": {
+    "protocol": "smoke",
+    "seeds": [
+      0
+    ],
+    "config_hash": "74c65e551659e57e3f01c163c028f5b5d8e8516adc703f838cc4482792f5eeb9",
+    "machine": {
+      "cpu": "Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz",
+      "logical_cores": 8,
+      "ram_total_mb": 15673.6,
+      "python": "3.12.3",
+      "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39"
+    },
+    "tests_passed": true,
+    "self_test": {
+      "replay_ok": true,
+      "restore_ok": true,
+      "dataset_isolation_ok": true
+    },
+    "multitask": {
+      "0": {
+        "navigation": {
+          "label": "multitask_seed0",
+          "task": "navigation",
+          "seed": 0,
+          "stream": "eval",
+          "n_episodes": 10,
+          "success": 0.7,
+          "mean_reward": 0.25999999999999973,
+          "path_ratio_median": 2.2
+        },
+        "pattern": {
+          "label": "multitask_seed0",
+          "task": "pattern",
+          "seed": 0,
+          "stream": "eval",
+          "n_episodes": 10,
+          "success": 1.0,
+          "mean_reward": 1.0
+        },
+        "recall": {
+          "label": "multitask_seed0",
+          "task": "recall",
+          "seed": 0,
+          "stream": "eval",
+          "n_episodes": 10,
+          "success": 0.6,
+          "mean_reward": 0.2
+        }
+      }
+    },
+    "random_baseline": {
+      "navigation": {
+        "task": "navigation",
+        "seed": 0,
+        "n_episodes": 10,
+        "success": 0.3
+      },
+      "pattern": {
+        "task": "pattern",
+        "seed": 0,
+        "n_episodes": 10,
+        "success": 0.1
+      },
+      "recall": {
+        "task": "recall",
+        "seed": 0,
+        "n_episodes": 10,
+        "success": 0.4
+      }
+    },
+    "variant_transfer": {
+      "pattern": {
+        "per_seed": {
+          "0": {
+            "areas": {
+              "T1_inherited": 0.95,
+              "T2_scratch": 0.35
+            },
+            "zero_shot": {
+              "T1_inherited": 0.9,
+              "T2_scratch": 0.3
+            }
+          }
+        },
+        "areas": {
+          "T2_scratch": 0.35,
+          "T1_inherited": 0.95
+        },
+        "zero_shot": {
+          "T2_scratch": 0.3,
+          "T1_inherited": 0.9
+        },
+        "final_target": null
+      }
+    },
+    "adaptation": {
+      "pattern": {
+        "per_seed": {
+          "0": {
+            "target_curve": {
+              "0": 0.9,
+              "25": 1.0
+            },
+            "zero_shot": 0.9,
+            "final_target": 1.0,
+            "pre": {
+              "navigation": 0.8,
+              "pattern": 1.0,
+              "recall": 0.6
+            },
+            "post": {
+              "navigation": 0.8,
+              "pattern": 1.0,
+              "recall": 0.45
+            },
+            "retention_pp": {
+              "navigation": 0.0,
+              "pattern": 0.0,
+              "recall": 14.999999999999996
+            },
+            "replay_final_target": null,
+            "replay_retention_pp": null,
+            "target_exposure": 25
+          }
+        },
+        "final_target": 1.0,
+        "zero_shot": 0.9,
+        "retention_pp": {
+          "navigation": 0.0,
+          "recall": 14.999999999999996,
+          "pattern": 0.0
+        },
+        "pre": {
+          "navigation": 0.8,
+          "recall": 0.6,
+          "pattern": 1.0
+        },
+        "post": {
+          "navigation": 0.8,
+          "recall": 0.45,
+          "pattern": 1.0
+        }
+      }
+    },
+    "benchmark": {
+      "decision_p95_ms": 0.4773789942264557,
+      "peak_rss_mb": 46.97265625,
+      "throughput": {
+        "activity_0.01": {
+          "event_events_per_s": 40579778.900370196,
+          "event_delivered": 63309,
+          "event_wall_ms": 1.5601119995117188,
+          "full_events_per_s": 26583665.776170813,
+          "full_delivered": 63309,
+          "full_wall_ms": 2.3814999982714653,
+          "speedup": 1.52649296910531
+        },
+        "activity_0.05": {
+          "event_events_per_s": 61649774.691059284,
+          "event_delivered": 295981,
+          "event_wall_ms": 4.801007002592087,
+          "full_events_per_s": 56506437.11650971,
+          "full_delivered": 295981,
+          "full_wall_ms": 5.238004997372627,
+          "speedup": 1.0910221531742412
+        },
+        "activity_0.2": {
+          "event_events_per_s": 92312744.93684036,
+          "event_delivered": 916312,
+          "event_wall_ms": 9.926170006394386,
+          "full_events_per_s": 78243622.33841792,
+          "full_delivered": 916312,
+          "full_wall_ms": 11.711011998355389,
+          "speedup": 1.1798117492256548
+        }
+      }
+    }
+  }
+}

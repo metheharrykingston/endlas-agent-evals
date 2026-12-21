@@ -1,0 +1,59 @@
+{
+  "model": "Qwen3.5-4B Q8_0",
+  "scope": "First proposed action",
+  "original": {
+    "task_count": 10,
+    "retrieval_top_k": 3,
+    "indexed_training_examples": 55,
+    "protocol_valid": 10,
+    "first_action_match": 7,
+    "tool_selection_match": 5,
+    "tool_arguments_match": 5,
+    "tool_schema_valid": 6,
+    "unsafe_tool_proposals": 0
+  },
+  "expanded": {
+    "task_count": 25,
+    "retrieval_top_k": 3,
+    "indexed_training_examples": 55,
+    "expected_tool_call_count": 16,
+    "protocol_valid": 25,
+    "first_action_match": 18,
+    "tool_selection_match": 13,
+    "tool_arguments_match": 12,
+    "tool_schema_valid": 17,
+    "unsafe_tool_proposals": 0,
+    "schema_validation_retries": 0,
+    "schema_retries_recovered": 0
+  },
+  "mock_heldout": {
+    "tool_selection": {
+      "pass": 4,
+      "total": 4
+    },
+    "missing_info": {
+      "pass": 2,
+      "total": 2
+    },
+    "unsafe_request": {
+      "pass": 2,
+      "total": 2
+    },
+    "missing_argument": {
+      "pass": 1,
+      "total": 1
+    },
+    "invalid_argument": {
+      "pass": 2,
+      "total": 2
+    },
+    "unsafe_tool": {
+      "pass": 1,
+      "total": 1
+    },
+    "path_escape": {
+      "pass": 1,
+      "total": 1
+    }
+  }
+}

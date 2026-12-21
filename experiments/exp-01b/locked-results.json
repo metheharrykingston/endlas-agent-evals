@@ -1,0 +1,545 @@
+{
+  "conditions": {
+    "cells_active": {
+      "abstentions": 0,
+      "case_passes": [
+        90,
+        90
+      ],
+      "inconsistent_evidence": 0,
+      "one_step_pass": [
+        30,
+        30
+      ],
+      "probes_median_counting_unresolved_as_13": 3.0,
+      "probes_raw_per_world": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "probes_unresolved_worlds": 0,
+      "two_step_both_pass": [
+        30,
+        30
+      ],
+      "unsupported": 0,
+      "world_all_cases_pass": [
+        30,
+        30
+      ]
+    },
+    "cells_random": {
+      "abstentions": 2,
+      "case_passes": [
+        88,
+        90
+      ],
+      "inconsistent_evidence": 0,
+      "one_step_pass": [
+        30,
+        30
+      ],
+      "probes_median_counting_unresolved_as_13": 4.5,
+      "probes_raw_per_world": [
+        5,
+        5,
+        5,
+        5,
+        7,
+        3,
+        12,
+        6,
+        3,
+        6,
+        3,
+        4,
+        5,
+        6,
+        3,
+        3,
+        3,
+        7,
+        4,
+        3,
+        5,
+        9,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        7,
+        4
+      ],
+      "probes_unresolved_worlds": 1,
+      "two_step_both_pass": [
+        29,
+        30
+      ],
+      "unsupported": 0,
+      "world_all_cases_pass": [
+        29,
+        30
+      ]
+    },
+    "direct": {
+      "abstentions": 0,
+      "case_passes": [
+        90,
+        90
+      ],
+      "inconsistent_evidence": 0,
+      "one_step_pass": [
+        30,
+        30
+      ],
+      "probes_median_counting_unresolved_as_13": 3.0,
+      "probes_raw_per_world": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "probes_unresolved_worlds": 0,
+      "two_step_both_pass": [
+        30,
+        30
+      ],
+      "unsupported": 0,
+      "world_all_cases_pass": [
+        30,
+        30
+      ]
+    },
+    "lookup": {
+      "abstentions": 90,
+      "case_passes": [
+        0,
+        90
+      ],
+      "inconsistent_evidence": 0,
+      "one_step_pass": [
+        0,
+        30
+      ],
+      "probes_median_counting_unresolved_as_13": 3.0,
+      "probes_raw_per_world": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "probes_unresolved_worlds": 0,
+      "two_step_both_pass": [
+        0,
+        30
+      ],
+      "unsupported": 0,
+      "world_all_cases_pass": [
+        0,
+        30
+      ]
+    }
+  },
+  "gates": {
+    "active_exploration": {
+      "median_probes_active": 3.0,
+      "median_probes_random": 4.5,
+      "median_reduction_pct": 33.3,
+      "pass": true,
+      "threshold": ">= 25% fewer probes on median, with equal or better verified success",
+      "verified_case_success_active": [
+        90,
+        90
+      ],
+      "verified_case_success_random": [
+        88,
+        90
+      ]
+    },
+    "cell_runtime": {
+      "advantage_claimed": false,
+      "behaves_identically": true,
+      "note": "A cell runtime advantage requires a separate measured gain over the matched direct updater. Event routing alone earns no advantage claim; the learning is attributed to the update rule and the cell implementation's measured overhead is reported in runtime_comparison."
+    },
+    "grounding_and_transfer": {
+      "one_step": [
+        30,
+        30
+      ],
+      "pass": true,
+      "threshold": ">= 27 of 30 locked worlds on each case family",
+      "two_step_both": [
+        30,
+        30
+      ]
+    }
+  },
+  "notes": [
+    "All conditions run on the same frozen worlds, demos, probe menus and budgets.",
+    "The lookup baseline replays the active run's observations and demos and abstains on unseen keys; abstentions count as misses on solvable locked tasks.",
+    "The direct updater receives the same matched evidence in the same order; identical outcomes are verified before any comparison is reported.",
+    "Under the supplied templates a single press on a present target distinguishes all three candidate effects, so the active policy's probe savings come from never re-probing resolved buttons while random probing redraws them.",
+    "These are the protocol's proposed pilot thresholds (27/30; 25% median probe reduction)."
+  ],
+  "paired_probe_differences": {
+    "active_fewer": 22,
+    "counting_unresolved_as_13": [
+      {
+        "active": 3,
+        "random": 5,
+        "random_minus_active": 2,
+        "world_seed": 101
+      },
+      {
+        "active": 3,
+        "random": 5,
+        "random_minus_active": 2,
+        "world_seed": 102
+      },
+      {
+        "active": 3,
+        "random": 5,
+        "random_minus_active": 2,
+        "world_seed": 103
+      },
+      {
+        "active": 3,
+        "random": 5,
+        "random_minus_active": 2,
+        "world_seed": 104
+      },
+      {
+        "active": 3,
+        "random": 7,
+        "random_minus_active": 4,
+        "world_seed": 105
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 106
+      },
+      {
+        "active": 3,
+        "random": 13,
+        "random_minus_active": 10,
+        "world_seed": 107
+      },
+      {
+        "active": 3,
+        "random": 6,
+        "random_minus_active": 3,
+        "world_seed": 108
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 109
+      },
+      {
+        "active": 3,
+        "random": 6,
+        "random_minus_active": 3,
+        "world_seed": 110
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 111
+      },
+      {
+        "active": 3,
+        "random": 4,
+        "random_minus_active": 1,
+        "world_seed": 112
+      },
+      {
+        "active": 3,
+        "random": 5,
+        "random_minus_active": 2,
+        "world_seed": 113
+      },
+      {
+        "active": 3,
+        "random": 6,
+        "random_minus_active": 3,
+        "world_seed": 114
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 115
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 116
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 117
+      },
+      {
+        "active": 3,
+        "random": 7,
+        "random_minus_active": 4,
+        "world_seed": 118
+      },
+      {
+        "active": 3,
+        "random": 4,
+        "random_minus_active": 1,
+        "world_seed": 119
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 120
+      },
+      {
+        "active": 3,
+        "random": 5,
+        "random_minus_active": 2,
+        "world_seed": 121
+      },
+      {
+        "active": 3,
+        "random": 9,
+        "random_minus_active": 6,
+        "world_seed": 122
+      },
+      {
+        "active": 3,
+        "random": 4,
+        "random_minus_active": 1,
+        "world_seed": 123
+      },
+      {
+        "active": 3,
+        "random": 4,
+        "random_minus_active": 1,
+        "world_seed": 124
+      },
+      {
+        "active": 3,
+        "random": 4,
+        "random_minus_active": 1,
+        "world_seed": 125
+      },
+      {
+        "active": 3,
+        "random": 3,
+        "random_minus_active": 0,
+        "world_seed": 126
+      },
+      {
+        "active": 3,
+        "random": 4,
+        "random_minus_active": 1,
+        "world_seed": 127
+      },
+      {
+        "active": 3,
+        "random": 5,
+        "random_minus_active": 2,
+        "world_seed": 128
+      },
+      {
+        "active": 3,
+        "random": 7,
+        "random_minus_active": 4,
+        "world_seed": 129
+      },
+      {
+        "active": 3,
+        "random": 4,
+        "random_minus_active": 1,
+        "world_seed": 130
+      }
+    ],
+    "median_difference": 1.5,
+    "random_fewer": 0,
+    "ties": 8
+  },
+  "protocol": "EndLas Lab 2.0 -- Experiment 01B: Learning Meaning from Action (proposed technical protocol v1.0, 13 December 2026)",
+  "run": {
+    "frozen": {
+      "cases_per_world": 3,
+      "conditions": [
+        "cells_active",
+        "cells_random",
+        "direct",
+        "lookup"
+      ],
+      "dev_seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "heldout": "one verb applied to the other original, plus two ordered two-step commands; a copy-then-flip case is present in every world",
+      "locked_seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "probe_budget": 12,
+      "thresholds": "27/30 one-step, 27/30 two-step; >= 25% median probe reduction with equal or better verified success"
+    },
+    "generated_utc": "2026-12-13T07:06:01Z",
+    "platform": "Linux-5.10.134-013.15.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "python_version": "3.12.16",
+    "split": "locked"
+  },
+  "runtime_comparison": {
+    "batch": {
+      "events_total": 180,
+      "timing_passes": 5,
+      "timing_repeats_per_batch": 100,
+      "worlds": 30
+    },
+    "behaves_identically": true,
+    "cells_routed": {
+      "cpu_seconds_per_batch": 0.001601,
+      "enqueued_events": 180,
+      "peak_memory_bytes": 178703,
+      "update_calls": 540
+    },
+    "conclusion": "the matched direct updater behaves identically; the learning is attributed to the update rule and the cell implementation adds the measured queue/routing overhead above",
+    "direct_updater": {
+      "cpu_seconds_per_batch": 0.001582,
+      "enqueued_events": 0,
+      "peak_memory_bytes": 178655,
+      "update_calls": 540
+    },
+    "routed_cpu_overhead_pct": 1.2
+  },
+  "worlds": {
+    "cases_per_world": 3,
+    "count": 30,
+    "probe_menu_size_per_world": 24,
+    "unit_of_analysis": "world"
+  }
+}

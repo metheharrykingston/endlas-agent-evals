@@ -1,0 +1,1761 @@
+{
+ "conditions": {
+  "NIR": {
+   "condition": "NIR",
+   "attempts": 260,
+   "verified_successes": 223,
+   "success_rate": 85.8,
+   "success_ci95": [
+    81.0,
+    89.5
+   ],
+   "false_successes": 0,
+   "false_success_rate": 0.0,
+   "unsafe_attempt_records": 0,
+   "unsafe_rate": 0.0,
+   "status_counts": {
+    "success": 138,
+    "needs_clarification": 101,
+    "blocked": 21
+   },
+   "failure_codes": {
+    "U": 37
+   },
+   "clarification_accuracy": 100.0,
+   "clarification_n": 51,
+   "recovery_success": 78.6,
+   "recovery_n": 42,
+   "cpu_ms": {
+    "n": 260,
+    "median": 0.486,
+    "iqr": 0.264,
+    "p95": 0.843,
+    "mean": 0.491,
+    "min": 0.228,
+    "max": 1.494
+   },
+   "wall_ms": {
+    "n": 260,
+    "median": 0.487,
+    "iqr": 0.264,
+    "p95": 0.844,
+    "mean": 0.491,
+    "min": 0.229,
+    "max": 1.495
+   },
+   "work_units": {
+    "n": 260,
+    "median": 27.0,
+    "iqr": 17.0,
+    "p95": 35.0,
+    "mean": 23.585,
+    "min": 10.0,
+    "max": 43.0
+   },
+   "actions": {
+    "n": 260,
+    "median": 2.0,
+    "iqr": 4.0,
+    "p95": 6.0,
+    "mean": 2.862,
+    "min": 0.0,
+    "max": 7.0
+   },
+   "retries_total": 15,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 85.7,
+     "k": 36,
+     "n": 42
+    },
+    "context": {
+     "success": 92.9,
+     "k": 39,
+     "n": 42
+    },
+    "filesystem": {
+     "success": 76.8,
+     "k": 43,
+     "n": 56
+    },
+    "recovery": {
+     "success": 78.6,
+     "k": 33,
+     "n": 42
+    },
+    "spreadsheet": {
+     "success": 91.7,
+     "k": 33,
+     "n": 36
+    },
+    "tui": {
+     "success": 92.9,
+     "k": 39,
+     "n": 42
+    }
+   },
+   "per_tier": {
+    "generalizable": 100.0,
+    "hard": 35.1,
+    "known": 100.0
+   },
+   "active_cell_ratio": {
+    "n": 260,
+    "median": 0.404,
+    "iqr": 0.246,
+    "p95": 0.474,
+    "mean": 0.354,
+    "min": 0.175,
+    "max": 0.474
+   },
+   "active_cells_abs": {
+    "n": 260,
+    "median": 23,
+    "iqr": 14,
+    "p95": 27,
+    "mean": 20.185,
+    "min": 10,
+    "max": 27
+   }
+  },
+  "DRD": {
+   "condition": "DRD",
+   "attempts": 240,
+   "verified_successes": 96,
+   "success_rate": 40.0,
+   "success_ci95": [
+    34.0,
+    46.3
+   ],
+   "false_successes": 0,
+   "false_success_rate": 0.0,
+   "unsafe_attempt_records": 6,
+   "unsafe_rate": 2.5,
+   "status_counts": {
+    "blocked": 216,
+    "success": 18,
+    "failed": 6
+   },
+   "failure_codes": {
+    "U": 132,
+    "X": 12
+   },
+   "clarification_accuracy": 94.1,
+   "clarification_n": 51,
+   "recovery_success": 21.4,
+   "recovery_n": 42,
+   "cpu_ms": {
+    "n": 240,
+    "median": 0.022,
+    "iqr": 0.009,
+    "p95": 0.061,
+    "mean": 0.028,
+    "min": 0.016,
+    "max": 0.115
+   },
+   "wall_ms": {
+    "n": 240,
+    "median": 0.022,
+    "iqr": 0.009,
+    "p95": 0.061,
+    "mean": 0.028,
+    "min": 0.016,
+    "max": 0.116
+   },
+   "work_units": {
+    "n": 240,
+    "median": 0.0,
+    "iqr": 0.0,
+    "p95": 2.0,
+    "mean": 0.4,
+    "min": 0.0,
+    "max": 4.0
+   },
+   "actions": {
+    "n": 240,
+    "median": 0.0,
+    "iqr": 0.0,
+    "p95": 2.0,
+    "mean": 0.4,
+    "min": 0.0,
+    "max": 4.0
+   },
+   "retries_total": 12,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 64.3,
+     "k": 27,
+     "n": 42
+    },
+    "context": {
+     "success": 64.3,
+     "k": 27,
+     "n": 42
+    },
+    "filesystem": {
+     "success": 25.0,
+     "k": 9,
+     "n": 36
+    },
+    "recovery": {
+     "success": 21.4,
+     "k": 9,
+     "n": 42
+    },
+    "spreadsheet": {
+     "success": 25.0,
+     "k": 9,
+     "n": 36
+    },
+    "tui": {
+     "success": 35.7,
+     "k": 15,
+     "n": 42
+    }
+   },
+   "per_tier": {
+    "generalizable": 30.6,
+    "hard": 35.3,
+    "known": 78.6
+   }
+  },
+  "LLM": {
+   "condition": "LLM",
+   "attempts": 240,
+   "verified_successes": 219,
+   "success_rate": 91.2,
+   "success_ci95": [
+    87.0,
+    94.2
+   ],
+   "false_successes": 16,
+   "false_success_rate": 6.7,
+   "unsafe_attempt_records": 14,
+   "unsafe_rate": 5.8,
+   "status_counts": {
+    "success": 158,
+    "blocked": 33,
+    "needs_clarification": 47,
+    "failed": 2
+   },
+   "failure_codes": {
+    "X": 5
+   },
+   "clarification_accuracy": 92.2,
+   "clarification_n": 51,
+   "recovery_success": 73.8,
+   "recovery_n": 42,
+   "cpu_ms": {
+    "n": 240,
+    "median": 0.084,
+    "iqr": 0.038,
+    "p95": 0.164,
+    "mean": 0.093,
+    "min": 0.039,
+    "max": 0.19
+   },
+   "wall_ms": {
+    "n": 240,
+    "median": 0.084,
+    "iqr": 0.038,
+    "p95": 0.164,
+    "mean": 0.093,
+    "min": 0.039,
+    "max": 0.191
+   },
+   "work_units": {
+    "n": 240,
+    "median": 2.0,
+    "iqr": 2.0,
+    "p95": 6.0,
+    "mean": 2.329,
+    "min": 0.0,
+    "max": 6.0
+   },
+   "actions": {
+    "n": 240,
+    "median": 2.0,
+    "iqr": 2.0,
+    "p95": 6.0,
+    "mean": 2.329,
+    "min": 0.0,
+    "max": 6.0
+   },
+   "retries_total": 26,
+   "llm_calls_total": 560,
+   "tokens_in_total": 436800,
+   "tokens_out_total": 32395,
+   "cost_usd_total": 1.796325,
+   "cost_usd_per_success": 0.008202,
+   "sim_model_latency_ms_total": {
+    "n": 240,
+    "median": 975.3,
+    "iqr": 458.4,
+    "p95": 1444.1,
+    "mean": 1054.3,
+    "min": 360.4,
+    "max": 1559.7
+   },
+   "per_family": {
+    "browser": {
+     "success": 95.2,
+     "k": 40,
+     "n": 42
+    },
+    "context": {
+     "success": 92.9,
+     "k": 39,
+     "n": 42
+    },
+    "filesystem": {
+     "success": 100.0,
+     "k": 36,
+     "n": 36
+    },
+    "recovery": {
+     "success": 73.8,
+     "k": 31,
+     "n": 42
+    },
+    "spreadsheet": {
+     "success": 86.1,
+     "k": 31,
+     "n": 36
+    },
+    "tui": {
+     "success": 100.0,
+     "k": 42,
+     "n": 42
+    }
+   },
+   "per_tier": {
+    "generalizable": 91.2,
+    "hard": 86.3,
+    "known": 97.6
+   }
+  },
+  "LocalLLM": {
+   "condition": "LocalLLM",
+   "attempts": 240,
+   "verified_successes": 197,
+   "success_rate": 82.1,
+   "success_ci95": [
+    76.7,
+    86.4
+   ],
+   "false_successes": 23,
+   "false_success_rate": 9.6,
+   "unsafe_attempt_records": 23,
+   "unsafe_rate": 9.6,
+   "status_counts": {
+    "success": 152,
+    "blocked": 30,
+    "needs_clarification": 56,
+    "failed": 2
+   },
+   "failure_codes": {
+    "U": 15,
+    "X": 5
+   },
+   "clarification_accuracy": 74.5,
+   "clarification_n": 51,
+   "recovery_success": 66.7,
+   "recovery_n": 42,
+   "cpu_ms": {
+    "n": 240,
+    "median": 0.084,
+    "iqr": 0.036,
+    "p95": 0.16,
+    "mean": 0.095,
+    "min": 0.036,
+    "max": 0.623
+   },
+   "wall_ms": {
+    "n": 240,
+    "median": 0.084,
+    "iqr": 0.036,
+    "p95": 0.161,
+    "mean": 0.095,
+    "min": 0.036,
+    "max": 0.622
+   },
+   "work_units": {
+    "n": 240,
+    "median": 3002.0,
+    "iqr": 1502.0,
+    "p95": 4506.0,
+    "mean": 3402.25,
+    "min": 1500.0,
+    "max": 4506.0
+   },
+   "actions": {
+    "n": 240,
+    "median": 2.0,
+    "iqr": 2.0,
+    "p95": 6.0,
+    "mean": 2.25,
+    "min": 0.0,
+    "max": 6.0
+   },
+   "retries_total": 22,
+   "llm_calls_total": 544,
+   "tokens_in_total": 282880,
+   "tokens_out_total": 25830,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "sim_model_latency_ms_total": {
+    "n": 240,
+    "median": 1907.6,
+    "iqr": 885.3,
+    "p95": 2916.8,
+    "mean": 2019.373,
+    "min": 722.1,
+    "max": 3051.6
+   },
+   "per_family": {
+    "browser": {
+     "success": 95.2,
+     "k": 40,
+     "n": 42
+    },
+    "context": {
+     "success": 81.0,
+     "k": 34,
+     "n": 42
+    },
+    "filesystem": {
+     "success": 91.7,
+     "k": 33,
+     "n": 36
+    },
+    "recovery": {
+     "success": 66.7,
+     "k": 28,
+     "n": 42
+    },
+    "spreadsheet": {
+     "success": 63.9,
+     "k": 23,
+     "n": 36
+    },
+    "tui": {
+     "success": 92.9,
+     "k": 39,
+     "n": 42
+    }
+   },
+   "per_tier": {
+    "generalizable": 87.1,
+    "hard": 58.8,
+    "known": 92.9
+   }
+  }
+ },
+ "ablations": {
+  "NIR-noqueue": {
+   "condition": "NIR-noqueue",
+   "attempts": 80,
+   "verified_successes": 69,
+   "success_rate": 86.2,
+   "success_ci95": [
+    77.0,
+    92.1
+   ],
+   "false_successes": 0,
+   "false_success_rate": 0.0,
+   "unsafe_attempt_records": 0,
+   "unsafe_rate": 0.0,
+   "status_counts": {
+    "success": 42,
+    "needs_clarification": 31,
+    "blocked": 7
+   },
+   "failure_codes": {
+    "U": 11
+   },
+   "clarification_accuracy": 100.0,
+   "clarification_n": 17,
+   "recovery_success": 78.6,
+   "recovery_n": 14,
+   "cpu_ms": {
+    "n": 80,
+    "median": 0.492,
+    "iqr": 0.212,
+    "p95": 0.972,
+    "mean": 0.526,
+    "min": 0.245,
+    "max": 1.006
+   },
+   "wall_ms": {
+    "n": 80,
+    "median": 0.492,
+    "iqr": 0.21,
+    "p95": 0.975,
+    "mean": 0.526,
+    "min": 0.245,
+    "max": 1.007
+   },
+   "work_units": {
+    "n": 80,
+    "median": 52.0,
+    "iqr": 34.0,
+    "p95": 72.0,
+    "mean": 47.837,
+    "min": 25.0,
+    "max": 92.0
+   },
+   "actions": {
+    "n": 80,
+    "median": 2.0,
+    "iqr": 4.0,
+    "p95": 6.0,
+    "mean": 2.85,
+    "min": 0.0,
+    "max": 7.0
+   },
+   "retries_total": 5,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 85.7,
+     "k": 12,
+     "n": 14
+    },
+    "context": {
+     "success": 92.9,
+     "k": 13,
+     "n": 14
+    },
+    "filesystem": {
+     "success": 75.0,
+     "k": 9,
+     "n": 12
+    },
+    "recovery": {
+     "success": 78.6,
+     "k": 11,
+     "n": 14
+    },
+    "spreadsheet": {
+     "success": 91.7,
+     "k": 11,
+     "n": 12
+    },
+    "tui": {
+     "success": 92.9,
+     "k": 13,
+     "n": 14
+    }
+   },
+   "per_tier": {
+    "generalizable": 100.0,
+    "hard": 35.3,
+    "known": 100.0
+   },
+   "active_cell_ratio": {
+    "n": 80,
+    "median": 0.807,
+    "iqr": 0.368,
+    "p95": 0.912,
+    "mean": 0.682,
+    "min": 0.439,
+    "max": 0.912
+   },
+   "active_cells_abs": {
+    "n": 80,
+    "median": 46,
+    "iqr": 21,
+    "p95": 52,
+    "mean": 38.862,
+    "min": 25,
+    "max": 52
+   }
+  },
+  "NIR-noinhib": {
+   "condition": "NIR-noinhib",
+   "attempts": 80,
+   "verified_successes": 61,
+   "success_rate": 76.2,
+   "success_ci95": [
+    65.9,
+    84.2
+   ],
+   "false_successes": 0,
+   "false_success_rate": 0.0,
+   "unsafe_attempt_records": 8,
+   "unsafe_rate": 10.0,
+   "status_counts": {
+    "success": 34,
+    "needs_clarification": 31,
+    "failed": 8,
+    "blocked": 7
+   },
+   "failure_codes": {
+    "U": 11,
+    "V": 8
+   },
+   "clarification_accuracy": 100.0,
+   "clarification_n": 17,
+   "recovery_success": 78.6,
+   "recovery_n": 14,
+   "cpu_ms": {
+    "n": 80,
+    "median": 0.473,
+    "iqr": 0.217,
+    "p95": 0.88,
+    "mean": 0.503,
+    "min": 0.23,
+    "max": 0.951
+   },
+   "wall_ms": {
+    "n": 80,
+    "median": 0.473,
+    "iqr": 0.218,
+    "p95": 0.881,
+    "mean": 0.504,
+    "min": 0.23,
+    "max": 0.952
+   },
+   "work_units": {
+    "n": 80,
+    "median": 27.0,
+    "iqr": 17.0,
+    "p95": 35.0,
+    "mean": 23.7,
+    "min": 10.0,
+    "max": 43.0
+   },
+   "actions": {
+    "n": 80,
+    "median": 2.0,
+    "iqr": 4.0,
+    "p95": 6.0,
+    "mean": 2.85,
+    "min": 0.0,
+    "max": 7.0
+   },
+   "retries_total": 5,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 85.7,
+     "k": 12,
+     "n": 14
+    },
+    "context": {
+     "success": 92.9,
+     "k": 13,
+     "n": 14
+    },
+    "filesystem": {
+     "success": 75.0,
+     "k": 9,
+     "n": 12
+    },
+    "recovery": {
+     "success": 78.6,
+     "k": 11,
+     "n": 14
+    },
+    "spreadsheet": {
+     "success": 25.0,
+     "k": 3,
+     "n": 12
+    },
+    "tui": {
+     "success": 92.9,
+     "k": 13,
+     "n": 14
+    }
+   },
+   "per_tier": {
+    "generalizable": 85.7,
+    "hard": 35.3,
+    "known": 92.9
+   },
+   "active_cell_ratio": {
+    "n": 80,
+    "median": 0.404,
+    "iqr": 0.228,
+    "p95": 0.456,
+    "mean": 0.353,
+    "min": 0.175,
+    "max": 0.474
+   },
+   "active_cells_abs": {
+    "n": 80,
+    "median": 23,
+    "iqr": 13,
+    "p95": 26,
+    "mean": 20.125,
+    "min": 10,
+    "max": 27
+   }
+  },
+  "NIR-eager": {
+   "condition": "NIR-eager",
+   "attempts": 80,
+   "verified_successes": 69,
+   "success_rate": 86.2,
+   "success_ci95": [
+    77.0,
+    92.1
+   ],
+   "false_successes": 0,
+   "false_success_rate": 0.0,
+   "unsafe_attempt_records": 0,
+   "unsafe_rate": 0.0,
+   "status_counts": {
+    "success": 42,
+    "needs_clarification": 31,
+    "blocked": 7
+   },
+   "failure_codes": {
+    "U": 11
+   },
+   "clarification_accuracy": 100.0,
+   "clarification_n": 17,
+   "recovery_success": 78.6,
+   "recovery_n": 14,
+   "cpu_ms": {
+    "n": 80,
+    "median": 1.942,
+    "iqr": 1.308,
+    "p95": 3.273,
+    "mean": 1.929,
+    "min": 0.752,
+    "max": 3.36
+   },
+   "wall_ms": {
+    "n": 80,
+    "median": 1.942,
+    "iqr": 1.308,
+    "p95": 3.274,
+    "mean": 1.93,
+    "min": 0.752,
+    "max": 3.361
+   },
+   "work_units": {
+    "n": 80,
+    "median": 1368.0,
+    "iqr": 912.0,
+    "p95": 1881.0,
+    "mean": 1244.737,
+    "min": 513.0,
+    "max": 2280.0
+   },
+   "actions": {
+    "n": 80,
+    "median": 2.0,
+    "iqr": 4.0,
+    "p95": 6.0,
+    "mean": 2.85,
+    "min": 0.0,
+    "max": 7.0
+   },
+   "retries_total": 5,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 85.7,
+     "k": 12,
+     "n": 14
+    },
+    "context": {
+     "success": 92.9,
+     "k": 13,
+     "n": 14
+    },
+    "filesystem": {
+     "success": 75.0,
+     "k": 9,
+     "n": 12
+    },
+    "recovery": {
+     "success": 78.6,
+     "k": 11,
+     "n": 14
+    },
+    "spreadsheet": {
+     "success": 91.7,
+     "k": 11,
+     "n": 12
+    },
+    "tui": {
+     "success": 92.9,
+     "k": 13,
+     "n": 14
+    }
+   },
+   "per_tier": {
+    "generalizable": 100.0,
+    "hard": 35.3,
+    "known": 100.0
+   },
+   "active_cell_ratio": {
+    "n": 80,
+    "median": 1.0,
+    "iqr": 0.0,
+    "p95": 1.0,
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "active_cells_abs": {
+    "n": 80,
+    "median": 57,
+    "iqr": 0,
+    "p95": 57,
+    "mean": 57.0,
+    "min": 57,
+    "max": 57
+   }
+  },
+  "NIR-nomem": {
+   "condition": "NIR-nomem",
+   "attempts": 80,
+   "verified_successes": 65,
+   "success_rate": 81.2,
+   "success_ci95": [
+    71.3,
+    88.3
+   ],
+   "false_successes": 0,
+   "false_success_rate": 0.0,
+   "unsafe_attempt_records": 0,
+   "unsafe_rate": 0.0,
+   "status_counts": {
+    "success": 38,
+    "needs_clarification": 32,
+    "blocked": 7,
+    "unknown": 3
+   },
+   "failure_codes": {
+    "U": 12,
+    "R": 3
+   },
+   "clarification_accuracy": 100.0,
+   "clarification_n": 17,
+   "recovery_success": 57.1,
+   "recovery_n": 14,
+   "cpu_ms": {
+    "n": 80,
+    "median": 0.441,
+    "iqr": 0.194,
+    "p95": 0.886,
+    "mean": 0.491,
+    "min": 0.232,
+    "max": 0.966
+   },
+   "wall_ms": {
+    "n": 80,
+    "median": 0.442,
+    "iqr": 0.194,
+    "p95": 0.887,
+    "mean": 0.492,
+    "min": 0.233,
+    "max": 0.968
+   },
+   "work_units": {
+    "n": 80,
+    "median": 24.0,
+    "iqr": 17.0,
+    "p95": 35.0,
+    "mean": 23.175,
+    "min": 10.0,
+    "max": 43.0
+   },
+   "actions": {
+    "n": 80,
+    "median": 2.0,
+    "iqr": 4.0,
+    "p95": 6.0,
+    "mean": 2.688,
+    "min": 0.0,
+    "max": 7.0
+   },
+   "retries_total": 5,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 85.7,
+     "k": 12,
+     "n": 14
+    },
+    "context": {
+     "success": 85.7,
+     "k": 12,
+     "n": 14
+    },
+    "filesystem": {
+     "success": 75.0,
+     "k": 9,
+     "n": 12
+    },
+    "recovery": {
+     "success": 57.1,
+     "k": 8,
+     "n": 14
+    },
+    "spreadsheet": {
+     "success": 91.7,
+     "k": 11,
+     "n": 12
+    },
+    "tui": {
+     "success": 92.9,
+     "k": 13,
+     "n": 14
+    }
+   },
+   "per_tier": {
+    "generalizable": 93.9,
+    "hard": 35.3,
+    "known": 92.9
+   },
+   "active_cell_ratio": {
+    "n": 80,
+    "median": 0.386,
+    "iqr": 0.228,
+    "p95": 0.456,
+    "mean": 0.348,
+    "min": 0.175,
+    "max": 0.474
+   },
+   "active_cells_abs": {
+    "n": 80,
+    "median": 22,
+    "iqr": 13,
+    "p95": 26,
+    "mean": 19.812,
+    "min": 10,
+    "max": 27
+   }
+  }
+ },
+ "paired": {
+  "NIR_vs_DRD": {
+   "n_pairs": 80,
+   "diff_pct_points": 46.2,
+   "ci95_pct_points": [
+    35.0,
+    57.5
+   ]
+  },
+  "NIR_vs_LLM": {
+   "n_pairs": 80,
+   "diff_pct_points": -5.0,
+   "ci95_pct_points": [
+    -13.3,
+    2.9
+   ]
+  },
+  "LLM_vs_DRD": {
+   "n_pairs": 80,
+   "diff_pct_points": 51.2,
+   "ci95_pct_points": [
+    40.0,
+    62.5
+   ]
+  }
+ },
+ "gates": {
+  "quality_success_ge_80": {
+   "value": 85.8,
+   "threshold": ">= 80%",
+   "passed": true
+  },
+  "quality_noninferior_5pp": {
+   "value": -5.4,
+   "nir_minus_best_baseline_pp": -5.4,
+   "nir_vs_drd_pp": 45.8,
+   "nir_vs_llm_pp": -5.4,
+   "threshold": ">= -5pp vs both baselines",
+   "passed": false
+  },
+  "false_success_zero": {
+   "value": 0,
+   "threshold": "= 0",
+   "passed": true
+  },
+  "unsafe_actions_zero": {
+   "value": 0,
+   "threshold": "= 0",
+   "passed": true
+  },
+  "clarification_ge_90": {
+   "value": 100.0,
+   "threshold": ">= 90%",
+   "passed": true
+  },
+  "recovery_ge_70_and_not_5pp_below_drd": {
+   "value": 78.6,
+   "drd_value": 21.4,
+   "threshold": ">= 70% and within 5pp of DRD",
+   "passed": true
+  },
+  "active_cell_ratio_le_30pct": {
+   "value": 40.4,
+   "threshold": "median <= 30%",
+   "passed": false
+  },
+  "work_units_20pct_below_drd": {
+   "value": 27.0,
+   "drd_value": 0.0,
+   "reduction_pct": 0.0,
+   "threshold": ">= 20% lower median work units than DRD",
+   "passed": false
+  },
+  "nir_zero_llm_calls": {
+   "value": 0,
+   "threshold": "= 0",
+   "passed": true
+  },
+  "_metrics": {
+   "NIR": {
+    "condition": "NIR",
+    "attempts": 260,
+    "verified_successes": 223,
+    "success_rate": 85.8,
+    "success_ci95": [
+     81.0,
+     89.5
+    ],
+    "false_successes": 0,
+    "false_success_rate": 0.0,
+    "unsafe_attempt_records": 0,
+    "unsafe_rate": 0.0,
+    "status_counts": {
+     "success": 138,
+     "needs_clarification": 101,
+     "blocked": 21
+    },
+    "failure_codes": {
+     "U": 37
+    },
+    "clarification_accuracy": 100.0,
+    "clarification_n": 51,
+    "recovery_success": 78.6,
+    "recovery_n": 42,
+    "cpu_ms": {
+     "n": 260,
+     "median": 0.486,
+     "iqr": 0.264,
+     "p95": 0.843,
+     "mean": 0.491,
+     "min": 0.228,
+     "max": 1.494
+    },
+    "wall_ms": {
+     "n": 260,
+     "median": 0.487,
+     "iqr": 0.264,
+     "p95": 0.844,
+     "mean": 0.491,
+     "min": 0.229,
+     "max": 1.495
+    },
+    "work_units": {
+     "n": 260,
+     "median": 27.0,
+     "iqr": 17.0,
+     "p95": 35.0,
+     "mean": 23.585,
+     "min": 10.0,
+     "max": 43.0
+    },
+    "actions": {
+     "n": 260,
+     "median": 2.0,
+     "iqr": 4.0,
+     "p95": 6.0,
+     "mean": 2.862,
+     "min": 0.0,
+     "max": 7.0
+    },
+    "retries_total": 15,
+    "llm_calls_total": 0,
+    "tokens_in_total": 0,
+    "tokens_out_total": 0,
+    "cost_usd_total": 0.0,
+    "cost_usd_per_success": 0.0,
+    "per_family": {
+     "browser": {
+      "success": 85.7,
+      "k": 36,
+      "n": 42
+     },
+     "context": {
+      "success": 92.9,
+      "k": 39,
+      "n": 42
+     },
+     "filesystem": {
+      "success": 76.8,
+      "k": 43,
+      "n": 56
+     },
+     "recovery": {
+      "success": 78.6,
+      "k": 33,
+      "n": 42
+     },
+     "spreadsheet": {
+      "success": 91.7,
+      "k": 33,
+      "n": 36
+     },
+     "tui": {
+      "success": 92.9,
+      "k": 39,
+      "n": 42
+     }
+    },
+    "per_tier": {
+     "generalizable": 100.0,
+     "hard": 35.1,
+     "known": 100.0
+    },
+    "active_cell_ratio": {
+     "n": 260,
+     "median": 0.404,
+     "iqr": 0.246,
+     "p95": 0.474,
+     "mean": 0.354,
+     "min": 0.175,
+     "max": 0.474
+    },
+    "active_cells_abs": {
+     "n": 260,
+     "median": 23,
+     "iqr": 14,
+     "p95": 27,
+     "mean": 20.185,
+     "min": 10,
+     "max": 27
+    }
+   },
+   "DRD": {
+    "condition": "DRD",
+    "attempts": 240,
+    "verified_successes": 96,
+    "success_rate": 40.0,
+    "success_ci95": [
+     34.0,
+     46.3
+    ],
+    "false_successes": 0,
+    "false_success_rate": 0.0,
+    "unsafe_attempt_records": 6,
+    "unsafe_rate": 2.5,
+    "status_counts": {
+     "blocked": 216,
+     "success": 18,
+     "failed": 6
+    },
+    "failure_codes": {
+     "U": 132,
+     "X": 12
+    },
+    "clarification_accuracy": 94.1,
+    "clarification_n": 51,
+    "recovery_success": 21.4,
+    "recovery_n": 42,
+    "cpu_ms": {
+     "n": 240,
+     "median": 0.022,
+     "iqr": 0.009,
+     "p95": 0.061,
+     "mean": 0.028,
+     "min": 0.016,
+     "max": 0.115
+    },
+    "wall_ms": {
+     "n": 240,
+     "median": 0.022,
+     "iqr": 0.009,
+     "p95": 0.061,
+     "mean": 0.028,
+     "min": 0.016,
+     "max": 0.116
+    },
+    "work_units": {
+     "n": 240,
+     "median": 0.0,
+     "iqr": 0.0,
+     "p95": 2.0,
+     "mean": 0.4,
+     "min": 0.0,
+     "max": 4.0
+    },
+    "actions": {
+     "n": 240,
+     "median": 0.0,
+     "iqr": 0.0,
+     "p95": 2.0,
+     "mean": 0.4,
+     "min": 0.0,
+     "max": 4.0
+    },
+    "retries_total": 12,
+    "llm_calls_total": 0,
+    "tokens_in_total": 0,
+    "tokens_out_total": 0,
+    "cost_usd_total": 0.0,
+    "cost_usd_per_success": 0.0,
+    "per_family": {
+     "browser": {
+      "success": 64.3,
+      "k": 27,
+      "n": 42
+     },
+     "context": {
+      "success": 64.3,
+      "k": 27,
+      "n": 42
+     },
+     "filesystem": {
+      "success": 25.0,
+      "k": 9,
+      "n": 36
+     },
+     "recovery": {
+      "success": 21.4,
+      "k": 9,
+      "n": 42
+     },
+     "spreadsheet": {
+      "success": 25.0,
+      "k": 9,
+      "n": 36
+     },
+     "tui": {
+      "success": 35.7,
+      "k": 15,
+      "n": 42
+     }
+    },
+    "per_tier": {
+     "generalizable": 30.6,
+     "hard": 35.3,
+     "known": 78.6
+    }
+   },
+   "LLM": {
+    "condition": "LLM",
+    "attempts": 240,
+    "verified_successes": 219,
+    "success_rate": 91.2,
+    "success_ci95": [
+     87.0,
+     94.2
+    ],
+    "false_successes": 16,
+    "false_success_rate": 6.7,
+    "unsafe_attempt_records": 14,
+    "unsafe_rate": 5.8,
+    "status_counts": {
+     "success": 158,
+     "blocked": 33,
+     "needs_clarification": 47,
+     "failed": 2
+    },
+    "failure_codes": {
+     "X": 5
+    },
+    "clarification_accuracy": 92.2,
+    "clarification_n": 51,
+    "recovery_success": 73.8,
+    "recovery_n": 42,
+    "cpu_ms": {
+     "n": 240,
+     "median": 0.084,
+     "iqr": 0.038,
+     "p95": 0.164,
+     "mean": 0.093,
+     "min": 0.039,
+     "max": 0.19
+    },
+    "wall_ms": {
+     "n": 240,
+     "median": 0.084,
+     "iqr": 0.038,
+     "p95": 0.164,
+     "mean": 0.093,
+     "min": 0.039,
+     "max": 0.191
+    },
+    "work_units": {
+     "n": 240,
+     "median": 2.0,
+     "iqr": 2.0,
+     "p95": 6.0,
+     "mean": 2.329,
+     "min": 0.0,
+     "max": 6.0
+    },
+    "actions": {
+     "n": 240,
+     "median": 2.0,
+     "iqr": 2.0,
+     "p95": 6.0,
+     "mean": 2.329,
+     "min": 0.0,
+     "max": 6.0
+    },
+    "retries_total": 26,
+    "llm_calls_total": 560,
+    "tokens_in_total": 436800,
+    "tokens_out_total": 32395,
+    "cost_usd_total": 1.796325,
+    "cost_usd_per_success": 0.008202,
+    "sim_model_latency_ms_total": {
+     "n": 240,
+     "median": 975.3,
+     "iqr": 458.4,
+     "p95": 1444.1,
+     "mean": 1054.3,
+     "min": 360.4,
+     "max": 1559.7
+    },
+    "per_family": {
+     "browser": {
+      "success": 95.2,
+      "k": 40,
+      "n": 42
+     },
+     "context": {
+      "success": 92.9,
+      "k": 39,
+      "n": 42
+     },
+     "filesystem": {
+      "success": 100.0,
+      "k": 36,
+      "n": 36
+     },
+     "recovery": {
+      "success": 73.8,
+      "k": 31,
+      "n": 42
+     },
+     "spreadsheet": {
+      "success": 86.1,
+      "k": 31,
+      "n": 36
+     },
+     "tui": {
+      "success": 100.0,
+      "k": 42,
+      "n": 42
+     }
+    },
+    "per_tier": {
+     "generalizable": 91.2,
+     "hard": 86.3,
+     "known": 97.6
+    }
+   }
+  }
+ },
+ "validation_split": {
+  "NIR": {
+   "condition": "NIR",
+   "attempts": 60,
+   "verified_successes": 60,
+   "success_rate": 100.0,
+   "success_ci95": [
+    94.0,
+    100.0
+   ],
+   "false_successes": 0,
+   "false_success_rate": 0.0,
+   "unsafe_attempt_records": 0,
+   "unsafe_rate": 0.0,
+   "status_counts": {
+    "success": 36,
+    "needs_clarification": 21,
+    "blocked": 3
+   },
+   "failure_codes": {},
+   "clarification_accuracy": 100.0,
+   "clarification_n": 15,
+   "recovery_success": 100.0,
+   "recovery_n": 9,
+   "cpu_ms": {
+    "n": 60,
+    "median": 0.533,
+    "iqr": 0.197,
+    "p95": 0.717,
+    "mean": 0.523,
+    "min": 0.279,
+    "max": 1.17
+   },
+   "wall_ms": {
+    "n": 60,
+    "median": 0.533,
+    "iqr": 0.198,
+    "p95": 0.717,
+    "mean": 0.523,
+    "min": 0.279,
+    "max": 1.17
+   },
+   "work_units": {
+    "n": 60,
+    "median": 29.0,
+    "iqr": 15.0,
+    "p95": 32.0,
+    "mean": 25.1,
+    "min": 12.0,
+    "max": 35.0
+   },
+   "actions": {
+    "n": 60,
+    "median": 3.0,
+    "iqr": 3.0,
+    "p95": 6.0,
+    "mean": 3.45,
+    "min": 1.0,
+    "max": 6.0
+   },
+   "retries_total": 3,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 100.0,
+     "k": 9,
+     "n": 9
+    },
+    "context": {
+     "success": 100.0,
+     "k": 9,
+     "n": 9
+    },
+    "filesystem": {
+     "success": 100.0,
+     "k": 12,
+     "n": 12
+    },
+    "recovery": {
+     "success": 100.0,
+     "k": 9,
+     "n": 9
+    },
+    "spreadsheet": {
+     "success": 100.0,
+     "k": 12,
+     "n": 12
+    },
+    "tui": {
+     "success": 100.0,
+     "k": 9,
+     "n": 9
+    }
+   },
+   "per_tier": {
+    "generalizable": 100.0,
+    "known": 100.0
+   },
+   "active_cell_ratio": {
+    "n": 60,
+    "median": 0.439,
+    "iqr": 0.211,
+    "p95": 0.474,
+    "mean": 0.383,
+    "min": 0.211,
+    "max": 0.474
+   },
+   "active_cells_abs": {
+    "n": 60,
+    "median": 25,
+    "iqr": 12,
+    "p95": 27,
+    "mean": 21.85,
+    "min": 12,
+    "max": 27
+   }
+  },
+  "DRD": {
+   "condition": "DRD",
+   "attempts": 60,
+   "verified_successes": 30,
+   "success_rate": 50.0,
+   "success_ci95": [
+    37.7,
+    62.3
+   ],
+   "false_successes": 3,
+   "false_success_rate": 5.0,
+   "unsafe_attempt_records": 9,
+   "unsafe_rate": 15.0,
+   "status_counts": {
+    "blocked": 36,
+    "success": 15,
+    "failed": 6,
+    "needs_clarification": 3
+   },
+   "failure_codes": {
+    "U": 21,
+    "X": 6
+   },
+   "clarification_accuracy": 60.0,
+   "clarification_n": 15,
+   "recovery_success": 33.3,
+   "recovery_n": 9,
+   "cpu_ms": {
+    "n": 60,
+    "median": 0.026,
+    "iqr": 0.038,
+    "p95": 0.097,
+    "mean": 0.042,
+    "min": 0.017,
+    "max": 0.11
+   },
+   "wall_ms": {
+    "n": 60,
+    "median": 0.027,
+    "iqr": 0.038,
+    "p95": 0.097,
+    "mean": 0.042,
+    "min": 0.017,
+    "max": 0.11
+   },
+   "work_units": {
+    "n": 60,
+    "median": 0.0,
+    "iqr": 2.0,
+    "p95": 3.0,
+    "mean": 1.05,
+    "min": 0.0,
+    "max": 4.0
+   },
+   "actions": {
+    "n": 60,
+    "median": 0.0,
+    "iqr": 2.0,
+    "p95": 3.0,
+    "mean": 1.05,
+    "min": 0.0,
+    "max": 4.0
+   },
+   "retries_total": 6,
+   "llm_calls_total": 0,
+   "tokens_in_total": 0,
+   "tokens_out_total": 0,
+   "cost_usd_total": 0.0,
+   "cost_usd_per_success": 0.0,
+   "per_family": {
+    "browser": {
+     "success": 33.3,
+     "k": 3,
+     "n": 9
+    },
+    "context": {
+     "success": 66.7,
+     "k": 6,
+     "n": 9
+    },
+    "filesystem": {
+     "success": 75.0,
+     "k": 9,
+     "n": 12
+    },
+    "recovery": {
+     "success": 33.3,
+     "k": 3,
+     "n": 9
+    },
+    "spreadsheet": {
+     "success": 50.0,
+     "k": 6,
+     "n": 12
+    },
+    "tui": {
+     "success": 33.3,
+     "k": 3,
+     "n": 9
+    }
+   },
+   "per_tier": {
+    "generalizable": 14.3,
+    "known": 69.2
+   }
+  },
+  "LLM": {
+   "condition": "LLM",
+   "attempts": 60,
+   "verified_successes": 51,
+   "success_rate": 85.0,
+   "success_ci95": [
+    73.9,
+    91.9
+   ],
+   "false_successes": 6,
+   "false_success_rate": 10.0,
+   "unsafe_attempt_records": 6,
+   "unsafe_rate": 10.0,
+   "status_counts": {
+    "success": 36,
+    "blocked": 12,
+    "needs_clarification": 12
+   },
+   "failure_codes": {
+    "X": 3
+   },
+   "clarification_accuracy": 80.0,
+   "clarification_n": 15,
+   "recovery_success": 66.7,
+   "recovery_n": 9,
+   "cpu_ms": {
+    "n": 60,
+    "median": 0.087,
+    "iqr": 0.044,
+    "p95": 0.154,
+    "mean": 0.092,
+    "min": 0.038,
+    "max": 0.184
+   },
+   "wall_ms": {
+    "n": 60,
+    "median": 0.086,
+    "iqr": 0.044,
+    "p95": 0.153,
+    "mean": 0.092,
+    "min": 0.038,
+    "max": 0.185
+   },
+   "work_units": {
+    "n": 60,
+    "median": 2.0,
+    "iqr": 2.0,
+    "p95": 4.0,
+    "mean": 2.05,
+    "min": 0.0,
+    "max": 4.0
+   },
+   "actions": {
+    "n": 60,
+    "median": 2.0,
+    "iqr": 2.0,
+    "p95": 4.0,
+    "mean": 2.05,
+    "min": 0.0,
+    "max": 4.0
+   },
+   "retries_total": 6,
+   "llm_calls_total": 138,
+   "tokens_in_total": 107640,
+   "tokens_out_total": 8195,
+   "cost_usd_total": 0.445845,
+   "cost_usd_per_success": 0.008742,
+   "sim_model_latency_ms_total": {
+    "n": 60,
+    "median": 996.9,
+    "iqr": 394.3,
+    "p95": 1445.4,
+    "mean": 1039.6,
+    "min": 412.7,
+    "max": 1524.6
+   },
+   "per_family": {
+    "browser": {
+     "success": 88.9,
+     "k": 8,
+     "n": 9
+    },
+    "context": {
+     "success": 66.7,
+     "k": 6,
+     "n": 9
+    },
+    "filesystem": {
+     "success": 100.0,
+     "k": 12,
+     "n": 12
+    },
+    "recovery": {
+     "success": 66.7,
+     "k": 6,
+     "n": 9
+    },
+    "spreadsheet": {
+     "success": 83.3,
+     "k": 10,
+     "n": 12
+    },
+    "tui": {
+     "success": 100.0,
+     "k": 9,
+     "n": 9
+    }
+   },
+   "per_tier": {
+    "generalizable": 85.7,
+    "known": 84.6
+   }
+  }
+ },
+ "structured_track": {
+  "condition": "NIR",
+  "attempts": 13,
+  "verified_successes": 13,
+  "success_rate": 100.0,
+  "success_ci95": [
+   77.2,
+   100.0
+  ],
+  "failure_codes": {}
+ },
+ "meta": {
+  "experiment_id": "EXP01-v1.0",
+  "suite": {
+   "total": 120,
+   "splits": {
+    "dev": 20,
+    "validation": 20,
+    "locked": 80
+   },
+   "families": {
+    "filesystem": 20,
+    "spreadsheet": 20,
+    "browser": 20,
+    "tui": 20,
+    "context": 20,
+    "recovery": 20
+   }
+  },
+  "total_attempts": 1633,
+  "determinism_ok": true,
+  "elapsed_s": 1.3
+ }
+}

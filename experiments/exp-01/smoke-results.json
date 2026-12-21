@@ -1,0 +1,70 @@
+{
+  "cases_per_condition": 10,
+  "pass_counts": {
+    "NIR": 10,
+    "DRD": 8,
+    "LLM": 10
+  },
+  "cases": [
+    {
+      "case": "T01",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T02",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T03",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T04",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T05",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T06",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T07",
+      "NIR": "PASS",
+      "DRD": "fail:failed",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T08",
+      "NIR": "PASS",
+      "DRD": "fail:blocked",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T09",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    },
+    {
+      "case": "T10",
+      "NIR": "PASS",
+      "DRD": "PASS",
+      "LLM": "PASS"
+    }
+  ]
+}

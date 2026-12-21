@@ -1,0 +1,18 @@
+{
+  "mode": "sandbox",
+  "run_date_utc": "2026-12-21",
+  "certified": true,
+  "scope": "Deterministic local sandbox systems and installed local tools; real third-party connectors are not certified.",
+  "injected_first_attempt_failure_recovered": true,
+  "injected_crash_after_tasks": 87,
+  "checkpoint_resume_completed": true,
+  "summary": {
+    "status": "completed",
+    "modulesCompleted": 21,
+    "modulesTotal": 21,
+    "tasksCompleted": 308,
+    "tasksFailed": 0,
+    "tasksBlocked": 0,
+    "tasksTotal": 308
+  }
+}

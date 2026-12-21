@@ -1,0 +1,3763 @@
+{
+  "effective_config_sha256": "6d8e86cbe794e76d9d2b22be9701c821c8379c2063c360150fb9a8099cd29e02",
+  "exit_code": 0,
+  "phase_seconds": {
+    "audit": 37.520437901999685,
+    "isolated_T1_s100": 8.650077472004341,
+    "p_T1_A0_short_s100_64": 0.10956964499200694,
+    "p_T1_A1_short_s100_64": 0.11696277100418229,
+    "p_T1_A2_short_s100_64": 0.11642596100864466,
+    "p_T1_A3_short_s100_64": 0.11683438198815566,
+    "p_T1_A4_short_s100_64": 0.12205071600328665,
+    "p_T1_A5_short_s100_64": 0.1161843720037723,
+    "p_T1_A6_short_s100_64": 0.10925194299488794,
+    "p_T1_A7_short_s100_64": 0.11910183599684387,
+    "p_T2_A0_short_s100_64": 0.11058001099445391,
+    "p_T2_A1_short_s100_64": 0.11966896800731774,
+    "p_T2_A2_short_s100_64": 0.13486790300521534,
+    "p_T2_A3_short_s100_64": 0.11678105700411834,
+    "p_T2_A4_short_s100_64": 0.1142984550097026,
+    "p_T2_A5_short_s100_64": 0.16738587300642394,
+    "p_T2_A6_short_s100_64": 0.11333413800457492,
+    "p_T2_A7_short_s100_64": 0.11080199900607113,
+    "r_R_s100_32": 0.0446733949938789,
+    "score_p_T1_A0_short_s100_1_source_all": 0.06530911799927708,
+    "score_p_T1_A0_short_s100_1_target_all": 0.07508054199570324,
+    "score_p_T1_A0_short_s100_2_source_all": 0.22842330399726052,
+    "score_p_T1_A0_short_s100_2_target_all": 0.29152507899561897,
+    "score_p_T1_A1_short_s100_1_source_all": 0.0688368539995281,
+    "score_p_T1_A1_short_s100_1_target_all": 0.07740607499727048,
+    "score_p_T1_A1_short_s100_2_source_all": 0.23641737700381782,
+    "score_p_T1_A1_short_s100_2_target_all": 0.2768983970017871,
+    "score_p_T1_A2_short_s100_1_source_all": 0.062423534007393755,
+    "score_p_T1_A2_short_s100_1_target_all": 0.07347210501029622,
+    "score_p_T1_A2_short_s100_2_source_all": 0.23425764200510457,
+    "score_p_T1_A2_short_s100_2_target_all": 0.2861241020000307,
+    "score_p_T1_A3_short_s100_1_source_all": 0.06451837299391627,
+    "score_p_T1_A3_short_s100_1_target_all": 0.07857347500976175,
+    "score_p_T1_A3_short_s100_2_source_all": 0.2303815760096768,
+    "score_p_T1_A3_short_s100_2_target_all": 0.2722288299992215,
+    "score_p_T1_A4_short_s100_1_source_all": 0.06763383799989242,
+    "score_p_T1_A4_short_s100_1_target_all": 0.07607274600013625,
+    "score_p_T1_A4_short_s100_2_source_all": 0.23965629600570537,
+    "score_p_T1_A4_short_s100_2_target_all": 0.27249619900248945,
+    "score_p_T1_A5_short_s100_1_source_all": 0.06656463799299672,
+    "score_p_T1_A5_short_s100_1_target_all": 0.07653826799651142,
+    "score_p_T1_A5_short_s100_2_source_all": 0.23517880900180899,
+    "score_p_T1_A5_short_s100_2_target_all": 0.28087866499845404,
+    "score_p_T1_A6_short_s100_1_source_all": 0.06437386199831963,
+    "score_p_T1_A6_short_s100_1_target_all": 0.07630464600515552,
+    "score_p_T1_A6_short_s100_2_source_all": 0.2377271989971632,
+    "score_p_T1_A6_short_s100_2_target_all": 0.2915212439984316,
+    "score_p_T1_A7_short_s100_1_source_all": 0.06548695599485654,
+    "score_p_T1_A7_short_s100_1_target_all": 0.07697615800134372,
+    "score_p_T1_A7_short_s100_2_source_all": 0.25108859200554434,
+    "score_p_T1_A7_short_s100_2_target_all": 0.2882819279911928,
+    "score_p_T2_A0_short_s100_1_source_all": 0.06717281299643219,
+    "score_p_T2_A0_short_s100_1_target_all": 0.07788167099351995,
+    "score_p_T2_A0_short_s100_2_source_all": 0.25571669900091365,
+    "score_p_T2_A0_short_s100_2_target_all": 0.2939381640026113,
+    "score_p_T2_A1_short_s100_1_source_all": 0.06898290100798476,
+    "score_p_T2_A1_short_s100_1_target_all": 0.07871141299256124,
+    "score_p_T2_A1_short_s100_2_source_all": 0.2479738910042215,
+    "score_p_T2_A1_short_s100_2_target_all": 0.33220322700799443,
+    "score_p_T2_A2_short_s100_1_source_all": 0.06616154700168408,
+    "score_p_T2_A2_short_s100_1_target_all": 0.07972304700524546,
+    "score_p_T2_A2_short_s100_2_source_all": 0.25890168800833635,
+    "score_p_T2_A2_short_s100_2_target_all": 0.3628515349992085,
+    "score_p_T2_A3_short_s100_1_source_all": 0.06416878299205564,
+    "score_p_T2_A3_short_s100_1_target_all": 0.07249880400195252,
+    "score_p_T2_A3_short_s100_2_source_all": 0.23780539700237568,
+    "score_p_T2_A3_short_s100_2_target_all": 0.2807483049982693,
+    "score_p_T2_A4_short_s100_1_source_all": 0.06539284199243411,
+    "score_p_T2_A4_short_s100_1_target_all": 0.07264771200425457,
+    "score_p_T2_A4_short_s100_2_source_all": 0.24558814300689846,
+    "score_p_T2_A4_short_s100_2_target_all": 0.2776742069981992,
+    "score_p_T2_A5_short_s100_1_source_all": 0.06546231199172325,
+    "score_p_T2_A5_short_s100_1_target_all": 0.07538918599311728,
+    "score_p_T2_A5_short_s100_2_source_all": 0.23314182700414676,
+    "score_p_T2_A5_short_s100_2_target_all": 0.2883096290024696,
+    "score_p_T2_A6_short_s100_1_source_all": 0.06326930400973652,
+    "score_p_T2_A6_short_s100_1_target_all": 0.07587757598957978,
+    "score_p_T2_A6_short_s100_2_source_all": 0.2381179490039358,
+    "score_p_T2_A6_short_s100_2_target_all": 0.3954154480015859,
+    "score_p_T2_A7_short_s100_1_source_all": 0.06275608799478505,
+    "score_p_T2_A7_short_s100_1_target_all": 0.0735361529950751,
+    "score_p_T2_A7_short_s100_2_source_all": 0.22781711000425275,
+    "score_p_T2_A7_short_s100_2_target_all": 0.27178270400327165,
+    "score_r_R_s100_0_source_all": 0.04706209299911279,
+    "score_r_R_s100_0_target_all": 0.056798769990564324
+  },
+  "profile": "smoke",
+  "raw_config_sha256": "28922be736ace424dc081454da5716b037ba79ffbb02a7bc193976a5e2a14b8c",
+  "recall": {
+    "100": {
+      "source": {
+        "accuracy": 0.25,
+        "calibration": {
+          "bins": {
+            "2": {
+              "accuracy": 0.25,
+              "confidence": 0.2695305198431015,
+              "episodes": 32
+            }
+          },
+          "expected_success": 0.25396786257624626,
+          "greedy_calibration_ece": 0.0195305198431015,
+          "sampled_success": 0.1875,
+          "sampling_agrees": true,
+          "sampling_standard_error": 0.07691995066886972,
+          "sampling_z": -0.8641173323469963
+        },
+        "episodes": 32,
+        "per_token": {},
+        "sampled_accuracy": 0.1875
+      },
+      "target": {
+        "accuracy": 0.25,
+        "calibration": {
+          "bins": {
+            "2": {
+              "accuracy": 0.25,
+              "confidence": 0.2695305198431015,
+              "episodes": 32
+            }
+          },
+          "expected_success": 0.25396786257624626,
+          "greedy_calibration_ece": 0.0195305198431015,
+          "sampled_success": 0.1875,
+          "sampling_agrees": true,
+          "sampling_standard_error": 0.07691995066886972,
+          "sampling_z": -0.8641173323469963
+        },
+        "episodes": 32,
+        "per_token": {},
+        "sampled_accuracy": 0.1875
+      },
+      "training": {
+        "checkpoint": "r_R_s100_32",
+        "encoder": 7739651724025306879,
+        "exposures": 32,
+        "metrics": {
+          "adam_first_bytes": 65552,
+          "adam_second_bytes": 65552,
+          "decisions": 32,
+          "delta_norm": 0.21406318808202335,
+          "feature_bytes": 32784,
+          "frozen_parameters": 0,
+          "gradient_bytes": 65552,
+          "gradient_norm": 0.16942105932558105,
+          "optimizer_step": 1,
+          "pending_batch": 0,
+          "reservoir_array_bytes": 2175176,
+          "rewards": 32,
+          "sequence_history_bytes": 0,
+          "token_buffer_array_bytes": 1871048,
+          "trainable_parameters": 16388,
+          "weights_bytes": 65552
+        }
+      }
+    }
+  },
+  "seconds": 62.67943593599193,
+  "split_sha256": "8acffed8525f44fce918feea0e6d69734020f25233be0f73d53ca1db835c1c69",
+  "trials": {
+    "T1_A0_short": {
+      "arm": "A0",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.25447550555691123,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999997857958078,
+                  "greedy_calibration_ece": 0.00447550555691123,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038272297830091874,
+                  "sampling_z": 5.596846918168065e-07
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.25447550555691123,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999997857958078,
+                  "greedy_calibration_ece": 0.00447550555691123,
+                  "sampled_success": 0.28125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038272297830091874,
+                  "sampling_z": 0.8165180350328655
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25472805835306644,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25001285783946514,
+              "greedy_calibration_ece": 0.004728058353066444,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654571073822664,
+              "sampling_z": -0.8166735567097747
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25472805835306644,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25001285783946514,
+              "greedy_calibration_ece": 0.004728058353066444,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654571073822664,
+              "sampling_z": -0.00016797596287416978
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T1_A0_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.15268818546117807,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.029087321818714384,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T1_A1_short": {
+      "arm": "A1",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.25524755707010627,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2499999701976776,
+                  "greedy_calibration_ece": 0.005247557070106268,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.0382717191333713,
+                  "sampling_z": 7.787035195319711e-07
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.25524755707010627,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2499999701976776,
+                  "greedy_calibration_ece": 0.005247557070106268,
+                  "sampled_success": 0.28125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.0382717191333713,
+                  "sampling_z": 0.8165306004002757
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25549780018627644,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25001266971230507,
+              "greedy_calibration_ece": 0.005497800186276436,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654448977616835,
+              "sampling_z": -0.8166841257300796
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25549780018627644,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25001266971230507,
+              "greedy_calibration_ece": 0.005497800186276436,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654448977616835,
+              "sampling_z": -0.00016552089304034537
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T1_A1_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.08227128859373578,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.08029984401637578,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T1_A2_short": {
+      "arm": "A2",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2718473509885371,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999997625127435,
+                  "greedy_calibration_ece": 0.021847350988537073,
+                  "sampled_success": 0.2578125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038251729468606915,
+                  "sampling_z": 0.20423975222185362
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2718473509885371,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999997625127435,
+                  "greedy_calibration_ece": 0.021847350988537073,
+                  "sampled_success": 0.296875,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038251729468606915,
+                  "sampling_z": 1.2254354090628987
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.296875
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2718219477683306,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500138459727168,
+              "greedy_calibration_ece": 0.021821947768330574,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650471352768672,
+              "sampling_z": -0.8171241102692754
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2718219477683306,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500138459727168,
+              "greedy_calibration_ece": 0.021821947768330574,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650471352768672,
+              "sampling_z": -0.00018098195625289838
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T1_A2_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.09630202058717006,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.06510732577147348,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T1_A3_short": {
+      "arm": "A3",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2718945206142962,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999995389953256,
+                  "greedy_calibration_ece": 0.021894520614296198,
+                  "sampled_success": 0.2578125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038251704158182694,
+                  "sampling_z": 0.20424047169663698
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2718945206142962,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999995389953256,
+                  "greedy_calibration_ece": 0.021894520614296198,
+                  "sampled_success": 0.296875,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038251704158182694,
+                  "sampling_z": 1.2254368042434018
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.296875
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.27215821482241154,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25003004260361195,
+              "greedy_calibration_ece": 0.022158214822411537,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650526159746955,
+              "sampling_z": -0.8173299626450811
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.27215821482241154,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25003004260361195,
+              "greedy_calibration_ece": 0.022158214822411537,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650526159746955,
+              "sampling_z": -0.00039268676408185475
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T1_A3_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.09656566745383167,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.06542359854558438,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T1_A4_short": {
+      "arm": "A4",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2718201903626323,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999994365498424,
+                  "greedy_calibration_ece": 0.021820190362632275,
+                  "sampled_success": 0.2578125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03825178392283336,
+                  "sampling_z": 0.2042403136224
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2718201903626323,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999994365498424,
+                  "greedy_calibration_ece": 0.021820190362632275,
+                  "sampled_success": 0.296875,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03825178392283336,
+                  "sampling_z": 1.2254345167163556
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.296875
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.27209276519715786,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25003091525286436,
+              "greedy_calibration_ece": 0.02209276519715786,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650547061485201,
+              "sampling_z": -0.8173391360163104
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.27209276519715786,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25003091525286436,
+              "greedy_calibration_ece": 0.02209276519715786,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650547061485201,
+              "sampling_z": -0.0004040920553249852
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T1_A4_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.0954139295940391,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.06661744291151249,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T1_A5_short": {
+      "arm": "A5",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.27186939446255565,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2499999487772584,
+                  "greedy_calibration_ece": 0.021869394462555647,
+                  "sampled_success": 0.2578125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03825168442777474,
+                  "sampling_z": 0.20424071095464938
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.27186939446255565,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2499999487772584,
+                  "greedy_calibration_ece": 0.021869394462555647,
+                  "sampled_success": 0.296875,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03825168442777474,
+                  "sampling_z": 1.2254375702395315
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.296875
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.27214142493903637,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500309171155095,
+              "greedy_calibration_ece": 0.02214142493903637,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650526921992273,
+              "sampling_z": -0.8173413119527437
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.27214142493903637,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500309171155095,
+              "greedy_calibration_ece": 0.02214142493903637,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07650526921992273,
+              "sampling_z": -0.0004041174656955382
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T1_A5_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.09537753124529498,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.06658533874653794,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T1_A6_short": {
+      "arm": "A6",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2568782097660005,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999998277053237,
+                  "greedy_calibration_ece": 0.006878209766000509,
+                  "sampled_success": 0.2578125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038268647421912355,
+                  "sampling_z": 0.20414929075842483
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2568782097660005,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999998277053237,
+                  "greedy_calibration_ece": 0.006878209766000509,
+                  "sampled_success": 0.2578125,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038268647421912355,
+                  "sampling_z": 0.20414929075842483
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25666109658777714,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500269878655672,
+              "greedy_calibration_ece": 0.006661096587777138,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.0765409757333993,
+              "sampling_z": -0.8169086853995126
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25666109658777714,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500269878655672,
+              "greedy_calibration_ece": 0.006661096587777138,
+              "sampled_success": 0.28125,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.0765409757333993,
+              "sampling_z": 0.4079254521550131
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.28125
+          },
+          "training": {
+            "checkpoint": "p_T1_A6_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.12072139482514035,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.037142304747809565,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T1_A7_short": {
+      "arm": "A7",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.264169046189636,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500000772997737,
+                  "greedy_calibration_ece": 0.014169046189635992,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.0382609529467353,
+                  "sampling_z": -2.0203305913654846e-06
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.264169046189636,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500000772997737,
+                  "greedy_calibration_ece": 0.014169046189635992,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.0382609529467353,
+                  "sampling_z": 0.612567667429887
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.26413945853710175,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500582570210099,
+              "greedy_calibration_ece": 0.014139458537101746,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07652764442093826,
+              "sampling_z": -0.8174595924697473
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.26413945853710175,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2500582570210099,
+              "greedy_calibration_ece": 0.014139458537101746,
+              "sampled_success": 0.28125,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07652764442093826,
+              "sampling_z": 0.40758791434139446
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.28125
+          },
+          "training": {
+            "checkpoint": "p_T1_A7_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.06444297844644746,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.03299603583990336,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A0_short": {
+      "arm": "A0",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2500038272701204,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999998230487108,
+                  "greedy_calibration_ece": 3.827270120382309e-06,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273276327215944,
+                  "sampling_z": 4.6233640324936515e-07
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2500038272701204,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.24999998230487108,
+                  "greedy_calibration_ece": 3.827270120382309e-06,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273276327215944,
+                  "sampling_z": 0.6123729124925376
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25031181797385216,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25001875776797533,
+              "greedy_calibration_ece": 0.0003118179738521576,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654846025723998,
+              "sampling_z": -0.8167212973047656
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25031181797385216,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25001875776797533,
+              "greedy_calibration_ece": 0.0003118179738521576,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654846025723998,
+              "sampling_z": -0.0002450443537635525
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A0_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.1507906526284685,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.0018500737383606188,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A1_short": {
+      "arm": "A1",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.250005095731467,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.25000000349245965,
+                  "greedy_calibration_ece": 5.095731467008591e-06,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03827327740780979,
+                  "sampling_z": -9.125060332814343e-08
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.250005095731467,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.25000000349245965,
+                  "greedy_calibration_ece": 5.095731467008591e-06,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03827327740780979,
+                  "sampling_z": 0.6123723416160292
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25035990215837955,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25002784188836813,
+              "greedy_calibration_ece": 0.00035990215837955475,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654938241014199,
+              "sampling_z": -0.8168301287311738
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25035990215837955,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25002784188836813,
+              "greedy_calibration_ece": 0.00035990215837955475,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07654938241014199,
+              "sampling_z": -0.0003637114695316075
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A1_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.0661312806332943,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.004369965433116315,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A2_short": {
+      "arm": "A2",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2500600698404014,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.25000284938141704,
+                  "greedy_calibration_ece": 6.0069840401411057e-05,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03827342228258045,
+                  "sampling_z": -7.444804376254872e-05
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.25,
+                      "confidence": 0.2500600698404014,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.25000284938141704,
+                  "greedy_calibration_ece": 6.0069840401411057e-05,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03827342228258045,
+                  "sampling_z": 0.612295666835335
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25122080743312836,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2501714313402772,
+              "greedy_calibration_ece": 0.001220807433128357,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656379354656828,
+              "sampling_z": -0.8185518041521629
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25122080743312836,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2501714313402772,
+              "greedy_calibration_ece": 0.001220807433128357,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656379354656828,
+              "sampling_z": -0.00223906539026081
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A2_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.1310095247704179,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.004390161050662987,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A3_short": {
+      "arm": "A3",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.265625,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.265625,
+                      "confidence": 0.25005648471415043,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500013788230717,
+                  "greedy_calibration_ece": 0.015568515285849571,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273347451232224,
+                  "sampling_z": -3.602567226384125e-05
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.265625,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.265625,
+                      "confidence": 0.25005648471415043,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500013788230717,
+                  "greedy_calibration_ece": 0.015568515285849571,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273347451232224,
+                  "sampling_z": 0.6123352865016709
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25167224556207657,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2501870272681117,
+              "greedy_calibration_ece": 0.0016722455620765686,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656525407109631,
+              "sampling_z": -0.8187398844115678
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.25167224556207657,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.2501870272681117,
+              "greedy_calibration_ece": 0.0016722455620765686,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656525407109631,
+              "sampling_z": -0.0024427172662163125
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A3_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.10949633526502975,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.008690326970603953,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A4_short": {
+      "arm": "A4",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.265625,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.265625,
+                      "confidence": 0.2500561298802495,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500015562400222,
+                  "greedy_calibration_ece": 0.0155688701197505,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273356507896435,
+                  "sampling_z": -4.0661184807801904e-05
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.265625,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.265625,
+                      "confidence": 0.2500561298802495,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500015562400222,
+                  "greedy_calibration_ece": 0.0155688701197505,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273356507896435,
+                  "sampling_z": 0.6123305060830656
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2516791485249996,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25018959771841764,
+              "greedy_calibration_ece": 0.0016791485249996185,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.0765655140312665,
+              "sampling_z": -0.8187706764799821
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2516791485249996,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25018959771841764,
+              "greedy_calibration_ece": 0.0016791485249996185,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.0765655140312665,
+              "sampling_z": -0.0024762808794076647
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A4_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.10829132220754095,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.008767051818604965,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A5_short": {
+      "arm": "A5",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.265625,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.265625,
+                      "confidence": 0.25005613593384624,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500015541445464,
+                  "greedy_calibration_ece": 0.015568864066153765,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273356400921124,
+                  "sampling_z": -4.0606434672454704e-05
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.265625,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.265625,
+                      "confidence": 0.25005613593384624,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.2500015541445464,
+                  "greedy_calibration_ece": 0.015568864066153765,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273356400921124,
+                  "sampling_z": 0.6123305625447989
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2516794912517071,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25018961168825626,
+              "greedy_calibration_ece": 0.001679491251707077,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656551530724233,
+              "sampling_z": -0.8187708452910583
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2516794912517071,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25018961168825626,
+              "greedy_calibration_ece": 0.001679491251707077,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656551530724233,
+              "sampling_z": -0.002476463294152588
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A5_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.10829485767793116,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.008767140459349176,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A6_short": {
+      "arm": "A6",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.234375,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.234375,
+                      "confidence": 0.25006434647366405,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.249998452141881,
+                  "greedy_calibration_ece": 0.015689346473664045,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03827319794924237,
+                  "sampling_z": 4.044235135678193e-05
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.234375,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.234375,
+                      "confidence": 0.25006434647366405,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.249998452141881,
+                  "greedy_calibration_ece": 0.015689346473664045,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.03827319794924237,
+                  "sampling_z": 0.6124141465576957
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2513234596699476,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25012494809925556,
+              "greedy_calibration_ece": 0.0013234596699476242,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07655908257792284,
+              "sampling_z": -0.8179950175802468
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.25,
+                  "confidence": 0.2513234596699476,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25012494809925556,
+              "greedy_calibration_ece": 0.0013234596699476242,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07655908257792284,
+              "sampling_z": -0.0016320480215836967
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A6_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.11598672233516516,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.006805266737040924,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "T2_A7_short": {
+      "arm": "A7",
+      "exposure": 64,
+      "seeds": {
+        "100": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.296875,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.296875,
+                      "confidence": 0.25005880557000637,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.25000353646464646,
+                  "greedy_calibration_ece": 0.04681619442999363,
+                  "sampled_success": 0.25,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273457502474614,
+                  "sampling_z": -9.239992614280984e-05
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.296875,
+                "calibration": {
+                  "bins": {
+                    "2": {
+                      "accuracy": 0.296875,
+                      "confidence": 0.25005880557000637,
+                      "episodes": 128
+                    }
+                  },
+                  "expected_success": 0.25000353646464646,
+                  "greedy_calibration_ece": 0.04681619442999363,
+                  "sampled_success": 0.2734375,
+                  "sampling_agrees": true,
+                  "sampling_standard_error": 0.038273457502474614,
+                  "sampling_z": 0.612277151439438
+                },
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.3125,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.3125,
+                  "confidence": 0.2510999944061041,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25021863635629416,
+              "greedy_calibration_ece": 0.06140000559389591,
+              "sampled_success": 0.1875,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656871204391041,
+              "sampling_z": -0.8191157286324269
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.5,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.3125,
+            "calibration": {
+              "bins": {
+                "2": {
+                  "accuracy": 0.3125,
+                  "confidence": 0.2510999944061041,
+                  "episodes": 32
+                }
+              },
+              "expected_success": 0.25021863635629416,
+              "greedy_calibration_ece": 0.06140000559389591,
+              "sampled_success": 0.25,
+              "sampling_agrees": true,
+              "sampling_standard_error": 0.07656871204391041,
+              "sampling_z": -0.0028554268507059665
+            },
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.5,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_A7_short_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.12138921266072891,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.00658727263981952,
+              "optimizer_step": 8,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        }
+      }
+    },
+    "isolated": {
+      "100": {
+        "alignment_sha256": "21e2c16f90f795ea0578cc7db3ad2f1ef3ef43a6caf8663103ed3ea5d32a5ad4",
+        "groups": {
+          "native/1/source": {
+            "entropy": 1.3853230790395537,
+            "margin": 0.010744169354438782,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2500582570210099
+          },
+          "native/1/target": {
+            "entropy": 1.3853230790395537,
+            "margin": 0.010744169354438782,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2500582570210099
+          },
+          "native/2/source": {
+            "entropy": 1.3853230731619812,
+            "margin": 0.011595614720135927,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.2500000772997737
+          },
+          "native/2/target": {
+            "entropy": 1.3853230731619812,
+            "margin": 0.011595614720135927,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.2500000772997737
+          },
+          "one_hot_learned/1/source": {
+            "entropy": 1.384838610113492,
+            "margin": 0.014190472662448883,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2500000009313226
+          },
+          "one_hot_learned/1/target": {
+            "entropy": 1.384838610113492,
+            "margin": 0.014190472662448883,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2500000009313226
+          },
+          "one_hot_learned/2/source": {
+            "entropy": 1.3853149958546922,
+            "margin": 0.01196095161139965,
+            "sampled_success": 0.2734375,
+            "success": 0.25,
+            "target_probability": 0.25000000139698386
+          },
+          "one_hot_learned/2/target": {
+            "entropy": 1.3853149958546922,
+            "margin": 0.01196095161139965,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.25000000139698386
+          },
+          "oracle_route/1/source": {
+            "entropy": 1.385153459076893,
+            "margin": 0.007494322955608368,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2501578126102686
+          },
+          "oracle_route/1/target": {
+            "entropy": 1.385153459076893,
+            "margin": 0.007494322955608368,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2501578126102686
+          },
+          "oracle_route/2/source": {
+            "entropy": 1.3851452780652074,
+            "margin": 0.008145748171955347,
+            "sampled_success": 0.2734375,
+            "success": 0.25,
+            "target_probability": 0.24999828659929335
+          },
+          "oracle_route/2/target": {
+            "entropy": 1.3851452780652074,
+            "margin": 0.008145748171955347,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.24999828659929335
+          },
+          "oracle_state/1/source": {
+            "entropy": 1.384596847956411,
+            "margin": 0.010641930624842644,
+            "sampled_success": 0.1875,
+            "success": 0.3125,
+            "target_probability": 0.2507162168622017
+          },
+          "oracle_state/1/target": {
+            "entropy": 1.384596847956411,
+            "margin": 0.010641930624842644,
+            "sampled_success": 0.375,
+            "success": 0.3125,
+            "target_probability": 0.2507162168622017
+          },
+          "oracle_state/2/source": {
+            "entropy": 1.385323502260521,
+            "margin": 0.011584143619984388,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.24999620486050844
+          },
+          "oracle_state/2/target": {
+            "entropy": 1.385323502260521,
+            "margin": 0.011584143619984388,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.24999620486050844
+          },
+          "oracle_transition/1/source": {
+            "entropy": 1.3807583180445193,
+            "margin": 0.03602477163076401,
+            "sampled_success": 0.25,
+            "success": 0.25,
+            "target_probability": 0.2578207813203335
+          },
+          "oracle_transition/1/target": {
+            "entropy": 1.3807583180445193,
+            "margin": 0.03602477163076401,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2578207813203335
+          },
+          "oracle_transition/2/source": {
+            "entropy": 1.3807583180445193,
+            "margin": 0.03602477163076401,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.2578207813203335
+          },
+          "oracle_transition/2/target": {
+            "entropy": 1.3807583180445193,
+            "margin": 0.03602477163076401,
+            "sampled_success": 0.2109375,
+            "success": 0.25,
+            "target_probability": 0.2578207813203335
+          },
+          "routing_1/1/source": {
+            "entropy": 1.3853991830347037,
+            "margin": 0.010874433442950249,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2500562444329262
+          },
+          "routing_1/1/target": {
+            "entropy": 1.3853991830347037,
+            "margin": 0.010874433442950249,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2500562444329262
+          },
+          "routing_1/2/source": {
+            "entropy": 1.3853887127795228,
+            "margin": 0.011822509113699198,
+            "sampled_success": 0.2890625,
+            "success": 0.25,
+            "target_probability": 0.25000003818422556
+          },
+          "routing_1/2/target": {
+            "entropy": 1.3853887127795228,
+            "margin": 0.011822509113699198,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.25000003818422556
+          },
+          "routing_half/1/source": {
+            "entropy": 1.3853230790395537,
+            "margin": 0.010744169354438782,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2500582570210099
+          },
+          "routing_half/1/target": {
+            "entropy": 1.3853230790395537,
+            "margin": 0.010744169354438782,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2500582570210099
+          },
+          "routing_half/2/source": {
+            "entropy": 1.3853230731619812,
+            "margin": 0.011595614720135927,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.2500000772997737
+          },
+          "routing_half/2/target": {
+            "entropy": 1.3853230731619812,
+            "margin": 0.011595614720135927,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.2500000772997737
+          },
+          "routing_quarter/1/source": {
+            "entropy": 1.385170975497122,
+            "margin": 0.010506821796298027,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2500623445957899
+          },
+          "routing_quarter/1/target": {
+            "entropy": 1.385170975497122,
+            "margin": 0.010506821796298027,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2500623445957899
+          },
+          "routing_quarter/2/source": {
+            "entropy": 1.3851925770062663,
+            "margin": 0.011174669023603201,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.250000138534233
+          },
+          "routing_quarter/2/target": {
+            "entropy": 1.3851925770062663,
+            "margin": 0.011174669023603201,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.250000138534233
+          },
+          "state_1/1/source": {
+            "entropy": 1.3853238355059991,
+            "margin": 0.010946370661258698,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2500300733372569
+          },
+          "state_1/1/target": {
+            "entropy": 1.3853238355059991,
+            "margin": 0.010946370661258698,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2500300733372569
+          },
+          "state_1/2/source": {
+            "entropy": 1.3853234089197668,
+            "margin": 0.011589579284191132,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.25000003911554813
+          },
+          "state_1/2/target": {
+            "entropy": 1.3853234089197668,
+            "margin": 0.011589579284191132,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.25000003911554813
+          },
+          "state_half/1/source": {
+            "entropy": 1.3853230790395537,
+            "margin": 0.010744169354438782,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.2500582570210099
+          },
+          "state_half/1/target": {
+            "entropy": 1.3853230790395537,
+            "margin": 0.010744169354438782,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.2500582570210099
+          },
+          "state_half/2/source": {
+            "entropy": 1.3853230731619812,
+            "margin": 0.011595614720135927,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.2500000772997737
+          },
+          "state_half/2/target": {
+            "entropy": 1.3853230731619812,
+            "margin": 0.011595614720135927,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.2500000772997737
+          },
+          "state_quarter/1/source": {
+            "entropy": 1.3853172747396008,
+            "margin": 0.010400539264082909,
+            "sampled_success": 0.1875,
+            "success": 0.25,
+            "target_probability": 0.25010871328413486
+          },
+          "state_quarter/1/target": {
+            "entropy": 1.3853172747396008,
+            "margin": 0.010400539264082909,
+            "sampled_success": 0.375,
+            "success": 0.25,
+            "target_probability": 0.25010871328413486
+          },
+          "state_quarter/2/source": {
+            "entropy": 1.3853223998357127,
+            "margin": 0.011609451845288277,
+            "sampled_success": 0.28125,
+            "success": 0.25,
+            "target_probability": 0.25000015972182155
+          },
+          "state_quarter/2/target": {
+            "entropy": 1.3853223998357127,
+            "margin": 0.011609451845288277,
+            "sampled_success": 0.21875,
+            "success": 0.25,
+            "target_probability": 0.25000015972182155
+          }
+        },
+        "rss_mb": 116.98046875
+      }
+    }
+  },
+  "verdict": "SMOKE_ONLY"
+}

@@ -1,0 +1,24 @@
+{
+  "verdict": "PARTIAL",
+  "protocol": "full",
+  "gates": {
+    "aggregate_success": 0.819,
+    "min_seed_success": 0.78,
+    "median_ratio_of_successful": 1.0,
+    "aggregate_success_ge_80": true,
+    "each_seed_ge_70": true,
+    "margin_over_random": 0.359,
+    "margin_ge_20pp": true,
+    "assoc_recall_ge_80pct": true,
+    "sparse_2x_throughput": false,
+    "p95_decision_le_50ms": true,
+    "correctness": true
+  },
+  "charts": [
+    "runs/exp08/report/training_curves.png",
+    "runs/exp08/report/eval_comparison.png",
+    "runs/exp08/report/ablations.png",
+    "runs/exp08/report/assoc_confusion.png",
+    "runs/exp08/report/benchmark.png"
+  ]
+}

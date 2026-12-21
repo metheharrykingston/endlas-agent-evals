@@ -1,0 +1,7 @@
+experiment,seed,variant,arm,checkpoint_episodes,target_success,source_task,source_success
+variant_transfer,0,pattern,T1_inherited,0,0.9000,,
+variant_transfer,0,pattern,T1_inherited,25,1.0000,,
+variant_transfer,0,pattern,T2_scratch,0,0.3000,,
+variant_transfer,0,pattern,T2_scratch,25,0.4000,,
+adaptation,0,pattern,pure_target,0,0.9000,,
+adaptation,0,pattern,pure_target,25,1.0000,,

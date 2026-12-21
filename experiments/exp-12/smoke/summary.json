@@ -1,0 +1,2787 @@
+{
+  "effective_config_sha256": "557ce24efcc36ef6cb9032713ab1e4de60761766ea4f2a662c6b97a4898e5bb7",
+  "exit_code": 0,
+  "outcomes": {
+    "100": {
+      "h": {
+        "B1": {
+          "recall_unchanged": true,
+          "retention": {
+            "source": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            },
+            "target": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            }
+          },
+          "source": {
+            "accuracy": 0.3333333333333333,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "source_omitted": {
+            "accuracy": 0.0,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.0
+          },
+          "target": {
+            "accuracy": 0.3333333333333333,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "target_omitted": {
+            "accuracy": 0.0,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.375
+          },
+          "training": {
+            "checkpoint": "h_B1_s100_96",
+            "encoder": 7739651724025306879,
+            "exposures": 96,
+            "metrics": {
+              "adam_first_bytes": 65616,
+              "adam_second_bytes": 65616,
+              "decisions": 96,
+              "delta_norm": 0.1309487086406556,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65616,
+              "gradient_norm": 0.278091296769793,
+              "optimizer_step": 3,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2227400,
+              "rewards": 96,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1961160,
+              "trainable_parameters": 16404,
+              "weights_bytes": 65616
+            }
+          }
+        },
+        "T1": {
+          "recall_unchanged": true,
+          "retention": {
+            "source": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            },
+            "target": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            }
+          },
+          "source": {
+            "accuracy": 0.16666666666666666,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.20833333333333334
+          },
+          "source_omitted": {
+            "accuracy": 0.25,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 1.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.0
+          },
+          "target": {
+            "accuracy": 0.16666666666666666,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "target_omitted": {
+            "accuracy": 0.25,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 1.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.375
+          },
+          "training": {
+            "checkpoint": "h_T1_s100_96",
+            "encoder": 7739651724025306879,
+            "exposures": 96,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 96,
+              "delta_norm": 0.1781142042219787,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.0331915908812377,
+              "optimizer_step": 3,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2227400,
+              "rewards": 96,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1961160,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        },
+        "T2": {
+          "recall_unchanged": true,
+          "retention": {
+            "source": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            },
+            "target": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            }
+          },
+          "source": {
+            "accuracy": 0.16666666666666666,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.20833333333333334
+          },
+          "source_omitted": {
+            "accuracy": 0.5,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 1.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 1.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.0
+          },
+          "target": {
+            "accuracy": 0.16666666666666666,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.20833333333333334
+          },
+          "target_omitted": {
+            "accuracy": 0.5,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 1.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 1.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.375
+          },
+          "training": {
+            "checkpoint": "h_T2_s100_96",
+            "encoder": 7739651724025306879,
+            "exposures": 96,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 96,
+              "delta_norm": 0.12735415330477673,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.0023194810207260042,
+              "optimizer_step": 3,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2227400,
+              "rewards": 96,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1961160,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        },
+        "identity": {
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "source_omitted": {
+            "accuracy": 0.25,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 1.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.0
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.3333333333333333,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "target_omitted": {
+            "accuracy": 0.25,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 1.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.375
+          }
+        },
+        "random": {
+          "source": {
+            "accuracy": 0.2916666666666667,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.5,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.6666666666666666,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.20833333333333334
+          },
+          "source_omitted": {
+            "accuracy": 0.125,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.5,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.0
+          },
+          "target": {
+            "accuracy": 0.16666666666666666,
+            "episodes": 24,
+            "per_token": {
+              "0": {
+                "accuracy": 0.16666666666666666,
+                "episodes": 6
+              },
+              "1": {
+                "accuracy": 0.16666666666666666,
+                "episodes": 6
+              },
+              "2": {
+                "accuracy": 0.16666666666666666,
+                "episodes": 6
+              },
+              "3": {
+                "accuracy": 0.16666666666666666,
+                "episodes": 6
+              }
+            },
+            "sampled_accuracy": 0.20833333333333334
+          },
+          "target_omitted": {
+            "accuracy": 0.375,
+            "episodes": 8,
+            "per_token": {
+              "0": {
+                "accuracy": 1.0,
+                "episodes": 2
+              },
+              "1": {
+                "accuracy": 0.5,
+                "episodes": 2
+              },
+              "2": {
+                "accuracy": 0.0,
+                "episodes": 2
+              },
+              "3": {
+                "accuracy": 0.0,
+                "episodes": 2
+              }
+            },
+            "sampled_accuracy": 0.375
+          }
+        }
+      },
+      "n": {
+        "B1": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.328125,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              },
+              "target": {
+                "accuracy": 0.328125,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2890625
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.46875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.21875
+              },
+              "target": {
+                "accuracy": 0.34375,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.125
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.34375,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.21875
+              },
+              "target": {
+                "accuracy": 0.4375,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.375,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.5,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.5,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.375
+          },
+          "target": {
+            "accuracy": 0.375,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.5,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.5,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.34375
+          },
+          "training": {
+            "checkpoint": "n_B1_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65616,
+              "adam_second_bytes": 65616,
+              "decisions": 64,
+              "delta_norm": 0.16197619588819165,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65616,
+              "gradient_norm": 0.13293165245260607,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2221256,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953480,
+              "trainable_parameters": 16404,
+              "weights_bytes": 65616
+            }
+          }
+        },
+        "T1": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.171875,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              },
+              "target": {
+                "accuracy": 0.171875,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.15625,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "target": {
+                "accuracy": 0.125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.125
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.1875
+              },
+              "target": {
+                "accuracy": 0.125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.1875,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.0,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.34375
+          },
+          "target": {
+            "accuracy": 0.1875,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.0,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.3125
+          },
+          "training": {
+            "checkpoint": "n_T1_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.1549082568288512,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.016890945379132424,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2221256,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953480,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        },
+        "T2": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.296875,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              },
+              "target": {
+                "accuracy": 0.296875,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.3125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "target": {
+                "accuracy": 0.3125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.25,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.21875
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.1875,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.0,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.34375
+          },
+          "target": {
+            "accuracy": 0.1875,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.0,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.3125
+          },
+          "training": {
+            "checkpoint": "n_T2_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.1542718649657541,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.0004868820356101113,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2221256,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953480,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        },
+        "identity": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.203125,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2890625
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              },
+              "target": {
+                "accuracy": 0.203125,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2890625
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.1875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "target": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              },
+              "target": {
+                "accuracy": 0.1875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.1875,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.0,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.34375
+          },
+          "target": {
+            "accuracy": 0.1875,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.0,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          }
+        },
+        "random": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.2421875,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.05555555555555555,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "source_order": {
+                "accuracy": 0.05555555555555555,
+                "pairs": 18
+              },
+              "target": {
+                "accuracy": 0.21875,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 18
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 18
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.1875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.375,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.21875
+              },
+              "target": {
+                "accuracy": 0.3125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.4375,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.625,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.375,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.375,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.625,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.34375
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.5,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.5,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.3125
+          }
+        }
+      },
+      "p": {
+        "B0": {
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.15625
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.28125
+          },
+          "training": {
+            "checkpoint": "p_B0_s100_64",
+            "encoder": null,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 1050384,
+              "adam_second_bytes": 1050384,
+              "delta_norm": 0.6519971457446408,
+              "feature_bytes": 32768,
+              "gradient_norm": 0.2702192851418744,
+              "optimizer_step": 2,
+              "parameters": 262596,
+              "pending_batch": 0,
+              "pending_gradient_bytes": 1050384,
+              "weights_bytes": 2097152
+            }
+          }
+        },
+        "B1": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.21875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.1875
+              },
+              "target": {
+                "accuracy": 0.34375,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.21875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.3125
+              }
+            }
+          },
+          "recall_unchanged": true,
+          "retention": {
+            "source": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            },
+            "target": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_B1_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65616,
+              "adam_second_bytes": 65616,
+              "decisions": 64,
+              "delta_norm": 0.14456554708419472,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65616,
+              "gradient_norm": 0.15263551490465374,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16404,
+              "weights_bytes": 65616
+            }
+          }
+        },
+        "B2": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.1875
+              },
+              "target": {
+                "accuracy": 0.15625,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.1875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target": {
+                "accuracy": 0.3125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.3125
+              }
+            }
+          },
+          "recall_unchanged": true,
+          "retention": {
+            "source": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            },
+            "target": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_B2_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.20613164428085615,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.029087768102042867,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1871048,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        },
+        "T1": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.1875
+              },
+              "target": {
+                "accuracy": 0.15625,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.1875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target": {
+                "accuracy": 0.3125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.3125
+              }
+            }
+          },
+          "causal": {
+            "cue_swap": {
+              "agreement": 0.25,
+              "changed_cases": 32
+            },
+            "remove": {
+              "agreement": 0.19047619047619047,
+              "changed_cases": 42
+            },
+            "reverse": {
+              "agreement": 0.0,
+              "changed_cases": 6
+            },
+            "token_swap": {
+              "agreement": 0.28125,
+              "changed_cases": 32
+            },
+            "zero_token": {
+              "agreement": null,
+              "changed_cases": 0
+            }
+          },
+          "recall_unchanged": true,
+          "retention": {
+            "source": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            },
+            "target": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T1_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.15268818546117807,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.029087321818714384,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        },
+        "T2": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.0625,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.1875
+              },
+              "target": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.25,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target": {
+                "accuracy": 0.15625,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.3125
+              }
+            }
+          },
+          "recall_unchanged": true,
+          "retention": {
+            "source": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            },
+            "target": {
+              "accuracy": 0.25,
+              "episodes": 32,
+              "per_token": {},
+              "sampled_accuracy": 0.1875
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          },
+          "training": {
+            "checkpoint": "p_T2_s100_64",
+            "encoder": 7739651724025306879,
+            "exposures": 64,
+            "metrics": {
+              "adam_first_bytes": 65808,
+              "adam_second_bytes": 65808,
+              "decisions": 64,
+              "delta_norm": 0.1507906526284685,
+              "feature_bytes": 32784,
+              "frozen_parameters": 16388,
+              "gradient_bytes": 65808,
+              "gradient_norm": 0.0018500737383606188,
+              "optimizer_step": 2,
+              "pending_batch": 0,
+              "reservoir_array_bytes": 2188488,
+              "rewards": 64,
+              "sequence_history_bytes": 16448,
+              "token_buffer_array_bytes": 1953992,
+              "trainable_parameters": 16452,
+              "weights_bytes": 65808
+            }
+          }
+        },
+        "identity": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2578125
+              },
+              "source_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.25,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.265625
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.34375,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.21875
+              },
+              "target": {
+                "accuracy": 0.15625,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.3125
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.25,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.25,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          }
+        },
+        "random": {
+          "c": {
+            "2": {
+              "source": {
+                "accuracy": 0.2578125,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.21428571428571427,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.25
+              },
+              "source_order": {
+                "accuracy": 0.21428571428571427,
+                "pairs": 14
+              },
+              "target": {
+                "accuracy": 0.2578125,
+                "episodes": 128,
+                "order": {
+                  "accuracy": 0.0,
+                  "pairs": 14
+                },
+                "per_token": {},
+                "sampled_accuracy": 0.2734375
+              },
+              "target_order": {
+                "accuracy": 0.0,
+                "pairs": 14
+              }
+            },
+            "3": {
+              "source": {
+                "accuracy": 0.1875,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.1875
+              },
+              "target": {
+                "accuracy": 0.40625,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.15625
+              }
+            },
+            "4": {
+              "source": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.28125
+              },
+              "target": {
+                "accuracy": 0.28125,
+                "episodes": 32,
+                "per_token": {},
+                "sampled_accuracy": 0.3125
+              }
+            }
+          },
+          "source": {
+            "accuracy": 0.3125,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.375,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.375,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.375,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.375,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.375,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.375,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.28125,
+            "episodes": 32,
+            "per_operation": {
+              "P0": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "P1": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "P2": {
+                "accuracy": 0.625,
+                "episodes": 8
+              },
+              "P3": {
+                "accuracy": 0.375,
+                "episodes": 8
+              }
+            },
+            "per_token": {
+              "0": {
+                "accuracy": 0.0,
+                "episodes": 8
+              },
+              "1": {
+                "accuracy": 0.375,
+                "episodes": 8
+              },
+              "2": {
+                "accuracy": 0.125,
+                "episodes": 8
+              },
+              "3": {
+                "accuracy": 0.625,
+                "episodes": 8
+              }
+            },
+            "sampled_accuracy": 0.25
+          }
+        }
+      },
+      "probes": {
+        "rss_mb": 106.11328125,
+        "scores": {
+          "B4_B1": {
+            "accuracy": 0.25,
+            "episodes": 320
+          },
+          "B4_B2": {
+            "accuracy": 0.25,
+            "episodes": 320
+          },
+          "B4_T1": {
+            "accuracy": 0.25,
+            "episodes": 320
+          },
+          "B4_T2": {
+            "accuracy": 0.25,
+            "episodes": 320
+          },
+          "object_distribution": {
+            "accuracy": 1,
+            "episodes": 320
+          },
+          "object_features": {
+            "accuracy": 1,
+            "episodes": 320
+          },
+          "token_features": {
+            "accuracy": 1,
+            "episodes": 320
+          }
+        }
+      },
+      "r": {
+        "identity": {
+          "source": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_token": {},
+            "sampled_accuracy": 0.21875
+          },
+          "target": {
+            "accuracy": 0.25,
+            "episodes": 32,
+            "per_token": {},
+            "sampled_accuracy": 0.40625
+          }
+        },
+        "immediate": {
+          "accuracy": 0.25,
+          "episodes": 32,
+          "per_token": {},
+          "sampled_accuracy": 0.1875
+        },
+        "random": {
+          "source": {
+            "accuracy": 0.21875,
+            "episodes": 32,
+            "per_token": {},
+            "sampled_accuracy": 0.1875
+          },
+          "target": {
+            "accuracy": 0.34375,
+            "episodes": 32,
+            "per_token": {},
+            "sampled_accuracy": 0.40625
+          }
+        },
+        "source": {
+          "accuracy": 0.25,
+          "episodes": 32,
+          "per_token": {},
+          "sampled_accuracy": 0.1875
+        },
+        "target": {
+          "accuracy": 0.25,
+          "episodes": 32,
+          "per_token": {},
+          "sampled_accuracy": 0.1875
+        },
+        "training": {
+          "checkpoint": "r_R_s100_32",
+          "encoder": 7739651724025306879,
+          "exposures": 32,
+          "metrics": {
+            "adam_first_bytes": 65552,
+            "adam_second_bytes": 65552,
+            "decisions": 32,
+            "delta_norm": 0.21406318808202335,
+            "feature_bytes": 32784,
+            "frozen_parameters": 0,
+            "gradient_bytes": 65552,
+            "gradient_norm": 0.16942105932558105,
+            "optimizer_step": 1,
+            "pending_batch": 0,
+            "reservoir_array_bytes": 2175176,
+            "rewards": 32,
+            "sequence_history_bytes": 0,
+            "token_buffer_array_bytes": 1871048,
+            "trainable_parameters": 16388,
+            "weights_bytes": 65552
+          }
+        }
+      }
+    }
+  },
+  "phase_seconds": {
+    "audit": 13.55337728500308,
+    "causal_T1_s100": 0.5553535369981546,
+    "h_B1_s100_96": 0.16568658300093375,
+    "h_T1_s100_96": 0.2506101290055085,
+    "h_T2_s100_96": 0.2418803199980175,
+    "h_identity_s100": 0.04832329299824778,
+    "n_B1_s100_64": 0.13995533500565216,
+    "n_T1_s100_64": 0.15046041300229263,
+    "n_T2_s100_64": 0.16021316200203728,
+    "n_identity_s100": 0.06553729799634311,
+    "p_B0_s100_64": 0.24543055200774688,
+    "p_B1_s100_64": 0.1068802619993221,
+    "p_B2_s100_64": 0.13883259700378403,
+    "p_T1_s100_64": 0.10941262300184462,
+    "p_T2_s100_64": 0.10920530499424785,
+    "p_identity_s100": 0.035642579998238944,
+    "probes_s100": 4.23092964499665,
+    "r_R_s100_32": 0.049894782991032116,
+    "score_h_B1_s100_0_source_all": 0.05484087399963755,
+    "score_h_B1_s100_0_target_all": 0.06902838099631481,
+    "score_h_B1_s100_1_source_omitted": 0.04378671498852782,
+    "score_h_B1_s100_1_source_seen": 0.06310449799639173,
+    "score_h_B1_s100_1_target_omitted": 0.04250925499945879,
+    "score_h_B1_s100_1_target_seen": 0.07205101700674277,
+    "score_h_T1_s100_0_source_all": 0.09436919399013277,
+    "score_h_T1_s100_0_target_all": 0.09020117699401453,
+    "score_h_T1_s100_1_source_omitted": 0.05436502399970777,
+    "score_h_T1_s100_1_source_seen": 0.062481508997734636,
+    "score_h_T1_s100_1_target_omitted": 0.06647468499431852,
+    "score_h_T1_s100_1_target_seen": 0.0714133489964297,
+    "score_h_T2_s100_0_source_all": 0.08215856800961774,
+    "score_h_T2_s100_0_target_all": 0.09308284800499678,
+    "score_h_T2_s100_1_source_omitted": 0.05322327700559981,
+    "score_h_T2_s100_1_source_seen": 0.10904042799666058,
+    "score_h_T2_s100_1_target_omitted": 0.06015230300545227,
+    "score_h_T2_s100_1_target_seen": 0.10389953201229218,
+    "score_h_identity_s100_1_source_omitted": 0.04762322500755545,
+    "score_h_identity_s100_1_source_seen": 0.07376132800709456,
+    "score_h_identity_s100_1_target_omitted": 0.0500011770054698,
+    "score_h_identity_s100_1_target_seen": 0.08543949500017334,
+    "score_h_random_s100_1_source_omitted": 0.04243823200522456,
+    "score_h_random_s100_1_source_seen": 0.06701102299848571,
+    "score_h_random_s100_1_target_omitted": 0.04770763199485373,
+    "score_h_random_s100_1_target_seen": 0.07665988799999468,
+    "score_n_B1_s100_1_source_all": 0.08308261400088668,
+    "score_n_B1_s100_1_target_all": 0.11987819698697422,
+    "score_n_B1_s100_2_source_all": 0.44064818701008335,
+    "score_n_B1_s100_2_target_all": 0.45376193699485157,
+    "score_n_B1_s100_3_source_all": 0.15297350099717733,
+    "score_n_B1_s100_3_target_all": 0.14784888799476903,
+    "score_n_B1_s100_4_source_all": 0.17156328400596976,
+    "score_n_B1_s100_4_target_all": 0.16300453699659556,
+    "score_n_T1_s100_1_source_all": 0.09766020999813918,
+    "score_n_T1_s100_1_target_all": 0.14575119299115613,
+    "score_n_T1_s100_2_source_all": 0.3178967610001564,
+    "score_n_T1_s100_2_target_all": 0.391698801991879,
+    "score_n_T1_s100_3_source_all": 0.12986060399271082,
+    "score_n_T1_s100_3_target_all": 0.14514897001208737,
+    "score_n_T1_s100_4_source_all": 0.15423733899660874,
+    "score_n_T1_s100_4_target_all": 0.15924663199984934,
+    "score_n_T2_s100_1_source_all": 0.0915009669988649,
+    "score_n_T2_s100_1_target_all": 0.10711658799846191,
+    "score_n_T2_s100_2_source_all": 0.3478844509954797,
+    "score_n_T2_s100_2_target_all": 0.40033851699263323,
+    "score_n_T2_s100_3_source_all": 0.13626805700187106,
+    "score_n_T2_s100_3_target_all": 0.14135232100670692,
+    "score_n_T2_s100_4_source_all": 0.15839506599877495,
+    "score_n_T2_s100_4_target_all": 0.15733263599395286,
+    "score_n_identity_s100_1_source_all": 0.10161421699740458,
+    "score_n_identity_s100_1_target_all": 0.11451458399824332,
+    "score_n_identity_s100_2_source_all": 0.33981860500352923,
+    "score_n_identity_s100_2_target_all": 0.4118995499884477,
+    "score_n_identity_s100_3_source_all": 0.14509171999816317,
+    "score_n_identity_s100_3_target_all": 0.16334431899304036,
+    "score_n_identity_s100_4_source_all": 0.14405404600256588,
+    "score_n_identity_s100_4_target_all": 0.17877651800517924,
+    "score_n_random_s100_1_source_all": 0.08418414600600954,
+    "score_n_random_s100_1_target_all": 0.11148176499409601,
+    "score_n_random_s100_2_source_all": 0.3485032210010104,
+    "score_n_random_s100_2_target_all": 0.4246497030108003,
+    "score_n_random_s100_3_source_all": 0.12946497500524856,
+    "score_n_random_s100_3_target_all": 0.15319600299699232,
+    "score_n_random_s100_4_source_all": 0.17193413399218116,
+    "score_n_random_s100_4_target_all": 0.170006148997345,
+    "score_p_B0_s100_1_source_all": 0.0790494279935956,
+    "score_p_B0_s100_1_target_all": 0.08993829900282435,
+    "score_p_B1_s100_0_source_all": 0.05086237099021673,
+    "score_p_B1_s100_0_target_all": 0.06356055098876823,
+    "score_p_B1_s100_1_source_all": 0.06721406300493982,
+    "score_p_B1_s100_1_target_all": 0.07599775600829162,
+    "score_p_B1_s100_2_source_all": 0.22839941900747363,
+    "score_p_B1_s100_2_target_all": 0.2518972779944306,
+    "score_p_B1_s100_3_source_all": 0.08842472299875226,
+    "score_p_B1_s100_3_target_all": 0.10047322801256087,
+    "score_p_B1_s100_4_source_all": 0.1015234510123264,
+    "score_p_B1_s100_4_target_all": 0.11575523200735915,
+    "score_p_B2_s100_0_source_all": 0.05178191101003904,
+    "score_p_B2_s100_0_target_all": 0.05998073500813916,
+    "score_p_B2_s100_1_source_all": 0.058528346999082714,
+    "score_p_B2_s100_1_target_all": 0.07001617099740542,
+    "score_p_B2_s100_2_source_all": 0.1850305840052897,
+    "score_p_B2_s100_2_target_all": 0.22529510800086427,
+    "score_p_B2_s100_3_source_all": 0.07857431899174117,
+    "score_p_B2_s100_3_target_all": 0.0867065459897276,
+    "score_p_B2_s100_4_source_all": 0.09359899400442373,
+    "score_p_B2_s100_4_target_all": 0.09889048799232114,
+    "score_p_T1_s100_0_source_all": 0.05095161701319739,
+    "score_p_T1_s100_0_target_all": 0.06144621600105893,
+    "score_p_T1_s100_1_source_all": 0.0666176819941029,
+    "score_p_T1_s100_1_target_all": 0.07372706999012735,
+    "score_p_T1_s100_2_source_all": 0.2220692699920619,
+    "score_p_T1_s100_2_target_all": 0.2606430660089245,
+    "score_p_T1_s100_3_source_all": 0.09169913599907886,
+    "score_p_T1_s100_3_target_all": 0.10319618000357877,
+    "score_p_T1_s100_4_source_all": 0.10412900299706962,
+    "score_p_T1_s100_4_target_all": 0.11333586699038278,
+    "score_p_T2_s100_0_source_all": 0.05419459199765697,
+    "score_p_T2_s100_0_target_all": 0.06328022399975453,
+    "score_p_T2_s100_1_source_all": 0.06601595199026633,
+    "score_p_T2_s100_1_target_all": 0.07521202400675975,
+    "score_p_T2_s100_2_source_all": 0.226154266987578,
+    "score_p_T2_s100_2_target_all": 0.25147465999179985,
+    "score_p_T2_s100_3_source_all": 0.09301992300606798,
+    "score_p_T2_s100_3_target_all": 0.10346375599328894,
+    "score_p_T2_s100_4_source_all": 0.20951630000490695,
+    "score_p_T2_s100_4_target_all": 0.21448282699566334,
+    "score_p_identity_s100_1_source_all": 0.06273720299941488,
+    "score_p_identity_s100_1_target_all": 0.06914299800700974,
+    "score_p_identity_s100_2_source_all": 0.21523801099101547,
+    "score_p_identity_s100_2_target_all": 0.2768088729935698,
+    "score_p_identity_s100_3_source_all": 0.14703283800918143,
+    "score_p_identity_s100_3_target_all": 0.15390767900680657,
+    "score_p_identity_s100_4_source_all": 0.25059495599998627,
+    "score_p_identity_s100_4_target_all": 0.2200259789970005,
+    "score_p_random_s100_1_source_all": 0.12693727000441868,
+    "score_p_random_s100_1_target_all": 0.13185753399739042,
+    "score_p_random_s100_2_source_all": 0.3212230999924941,
+    "score_p_random_s100_2_target_all": 0.35097362600208726,
+    "score_p_random_s100_3_source_all": 0.10542090800299775,
+    "score_p_random_s100_3_target_all": 0.12051231600344181,
+    "score_p_random_s100_4_source_all": 0.12360233999788761,
+    "score_p_random_s100_4_target_all": 0.18838638499437366,
+    "score_r_R_s100_0_immediate_all": 0.043343152006855235,
+    "score_r_R_s100_0_source_all": 0.057957861994509585,
+    "score_r_R_s100_0_target_all": 0.06906463399354834,
+    "score_r_identity_s100_0_source_all": 0.055377185010001995,
+    "score_r_identity_s100_0_target_all": 0.06187396599852946,
+    "score_r_random_s100_0_source_all": 0.05387556899222545,
+    "score_r_random_s100_0_target_all": 0.0665235790074803
+  },
+  "primary": "T1",
+  "profile": "smoke",
+  "raw_config_sha256": "63a9c338667d8bc89be0afa147a4ff1ea08445eed24f74f6963cdb2c7bc879ff",
+  "seconds": 41.44126308300474,
+  "split_sha256": "8acffed8525f44fce918feea0e6d69734020f25233be0f73d53ca1db835c1c69",
+  "verdict": "SMOKE_ONLY"
+}
