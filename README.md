@@ -29,9 +29,9 @@ The goal is rigorous, reproducible reporting wherever enough public detail is av
 
 ## Standalone browser previews
 
-These downloads install the desktop browser. Local AI requires the separately running Qwen service. n8n and the EndLas backend are separate services. A full-stack installer is still pending.
+These downloads install the desktop browser. The Windows preview includes a Workflows panel that connects to a separately running Qwen planner and EndLas API. The API connects to your n8n instance. A full-stack installer is still pending.
 
-- [Windows x64 setup (.exe)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-windows-preview.1) — unsigned preview. Setup verified in Wine. Native Windows launch is pending.
+- [Windows x64 setup (.exe)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-windows-preview.2) — unsigned preview with the Workflows panel. Install and uninstall verified in Wine. Native Windows launch is pending.
 - [Ubuntu 24.04 x86-64 installer (.deb)](https://github.com/metheharrykingston/endlas-agent-evals/releases/tag/desktop-v0.3.0-preview.1) — install and browser launch verified on Ubuntu 24.04.
 
 Both downloads include installation steps and a checksum.
