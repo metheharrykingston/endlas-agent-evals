@@ -2,6 +2,8 @@
 
 This is where we keep the public results from Endlas experiments and agent tests. Start with the run you’re interested in. Each report gives the setup and results, with charts or data tables where we have them.
 
+[Eval cards](eval-cards/README.md) · [Versioned scorecard](scorecard.md) · [Failure analysis](failure-analysis.md) · [Public synthetic examples](synthetic-examples.md)
+
 ## Experiments
 
 | Experiment | Run | What happened |
